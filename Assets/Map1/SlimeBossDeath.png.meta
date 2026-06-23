@@ -1,0 +1,727 @@
+fileFormatVersion: 2
+guid: 391b970eb71238a4d88d0a4f7082b0b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3425165768543334321
+    second: SlimeBossDeath_0
+  - first:
+      213: -483354049045496357
+    second: SlimeBossDeath_1
+  - first:
+      213: 8625383825558491991
+    second: SlimeBossDeath_2
+  - first:
+      213: -1898987092386913564
+    second: SlimeBossDeath_3
+  - first:
+      213: -7647021371472656046
+    second: SlimeBossDeath_4
+  - first:
+      213: -7478592861829728775
+    second: SlimeBossDeath_5
+  - first:
+      213: -3945481497299200472
+    second: SlimeBossDeath_6
+  - first:
+      213: -1430527127719230134
+    second: SlimeBossDeath_7
+  - first:
+      213: -1583582328962549270
+    second: SlimeBossDeath_8
+  - first:
+      213: -60933828260051096
+    second: SlimeBossDeath_9
+  - first:
+      213: 6435588550709374184
+    second: SlimeBossDeath_10
+  - first:
+      213: 8705133357124989132
+    second: SlimeBossDeath_11
+  - first:
+      213: -192103913417355973
+    second: SlimeBossDeath_12
+  - first:
+      213: 6682075493978118993
+    second: SlimeBossDeath_13
+  - first:
+      213: 1411919602678328818
+    second: SlimeBossDeath_14
+  - first:
+      213: -9149171955755149245
+    second: SlimeBossDeath_15
+  - first:
+      213: 3888253903848966424
+    second: SlimeBossDeath_16
+  - first:
+      213: 4388002424638314275
+    second: SlimeBossDeath_17
+  - first:
+      213: 4526727329216453299
+    second: SlimeBossDeath_18
+  - first:
+      213: -7516973610157200317
+    second: SlimeBossDeath_19
+  - first:
+      213: 3543031489493921279
+    second: SlimeBossDeath_20
+  - first:
+      213: -6409086834833227243
+    second: SlimeBossDeath_21
+  - first:
+      213: -5705684121179688519
+    second: SlimeBossDeath_22
+  - first:
+      213: -2384351417916799109
+    second: SlimeBossDeath_23
+  - first:
+      213: -2872179657339556499
+    second: SlimeBossDeath_24
+  - first:
+      213: -7928429934714298013
+    second: SlimeBossDeath_25
+  - first:
+      213: -2903288972464100018
+    second: SlimeBossDeath_26
+  - first:
+      213: -2947734042553504026
+    second: SlimeBossDeath_27
+  - first:
+      213: -7087270559781646759
+    second: SlimeBossDeath_28
+  - first:
+      213: 3281658626190485872
+    second: SlimeBossDeath_29
+  - first:
+      213: -5009056263241406548
+    second: SlimeBossDeath_30
+  - first:
+      213: 5609299433666704347
+    second: SlimeBossDeath_31
+  - first:
+      213: -3861850319575682731
+    second: SlimeBossDeath_32
+  - first:
+      213: -889950046919373707
+    second: SlimeBossDeath_33
+  - first:
+      213: -6960095208469704277
+    second: SlimeBossDeath_34
+  - first:
+      213: 7369225816458697409
+    second: SlimeBossDeath_35
+  - first:
+      213: -4728197893200644561
+    second: SlimeBossDeath_36
+  - first:
+      213: 7706205679621624087
+    second: SlimeBossDeath_37
+  - first:
+      213: 8968050551972441979
+    second: SlimeBossDeath_38
+  - first:
+      213: -8644073315129387471
+    second: SlimeBossDeath_39
+  - first:
+      213: 6150339132366785361
+    second: SlimeBossDeath_40
+  - first:
+      213: 3928208163324916852
+    second: SlimeBossDeath_41
+  - first:
+      213: -1357968876703162703
+    second: SlimeBossDeath_42
+  - first:
+      213: -1151107164311006195
+    second: SlimeBossDeath_43
+  - first:
+      213: 7522856041667996051
+    second: SlimeBossDeath_44
+  - first:
+      213: -8870626080807410391
+    second: SlimeBossDeath_45
+  - first:
+      213: 7587229115741428579
+    second: SlimeBossDeath_46
+  - first:
+      213: 8793653236248400399
+    second: SlimeBossDeath_47
+  - first:
+      213: 706203424722048807
+    second: SlimeBossDeath_48
+  - first:
+      213: -1065183370554799386
+    second: SlimeBossDeath_49
+  - first:
+      213: -7785956159614407776
+    second: SlimeBossDeath_50
+  - first:
+      213: 3052526142621116382
+    second: SlimeBossDeath_51
+  - first:
+      213: 1560806189068944509
+    second: SlimeBossDeath_52
+  - first:
+      213: -2104157804176498553
+    second: SlimeBossDeath_53
+  - first:
+      213: 2684209096637049444
+    second: SlimeBossDeath_54
+  - first:
+      213: -3577808287314138595
+    second: SlimeBossDeath_55
+  - first:
+      213: -2319589798212646934
+    second: SlimeBossDeath_56
+  - first:
+      213: -8449309846835062927
+    second: SlimeBossDeath_57
+  - first:
+      213: 556615707537889045
+    second: SlimeBossDeath_58
+  - first:
+      213: 2037177504016558832
+    second: SlimeBossDeath_59
+  - first:
+      213: 1669539188448861268
+    second: SlimeBossDeath_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 375
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SlimeBossDeath_0
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 698
+        width: 303
+        height: 318
+      alignment: 9
+      pivot: {x: 0.49198505, y: 0.25561735}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf6ad28e12a88f20800000000000000
+      internalID: 3425165768543334321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_1
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 698
+        width: 326
+        height: 286
+      alignment: 9
+      pivot: {x: 0.503725, y: 0.3004513}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd75e5ad08ca49f0800000000000000
+      internalID: -483354049045496357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_2
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 704
+        width: 321
+        height: 320
+      alignment: 9
+      pivot: {x: 0.49243468, y: 0.3178587}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75350ddd3e483b770800000000000000
+      internalID: 8625383825558491991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_3
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 468
+        width: 290
+        height: 222
+      alignment: 9
+      pivot: {x: 0.50000006, y: 0.2648024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2e93dfc4175a5e0800000000000000
+      internalID: -1898987092386913564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_4
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 470
+        width: 322
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2807558}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2594d8b049250e590800000000000000
+      internalID: -7647021371472656046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_5
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 471
+        width: 303
+        height: 216
+      alignment: 9
+      pivot: {x: 0.4879779, y: 0.24702567}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5fdda5a63b63890800000000000000
+      internalID: -7478592861829728775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_6
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 471
+        width: 360
+        height: 215
+      alignment: 9
+      pivot: {x: 0.50000036, y: 0.22890568}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826da957b75de39c0800000000000000
+      internalID: -3945481497299200472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_7
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 290
+        width: 282
+        height: 168
+      alignment: 9
+      pivot: {x: 0.49999994, y: 0.23256992}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a454cb6182fb52ce0800000000000000
+      internalID: -1430527127719230134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_8
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 295
+        width: 285
+        height: 165
+      alignment: 9
+      pivot: {x: 0.51704276, y: 0.27186373}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9f991134cf50ae0800000000000000
+      internalID: -1583582328962549270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_9
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 293
+        width: 286
+        height: 164
+      alignment: 9
+      pivot: {x: 0.50849175, y: 0.21123914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86741cb8105872ff0800000000000000
+      internalID: -60933828260051096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_10
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 707
+        width: 366
+        height: 317
+      alignment: 9
+      pivot: {x: 0.48009387, y: 0.24335487}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec6a9d80bdcf4950800000000000000
+      internalID: 6435588550709374184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_11
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 297
+        width: 349
+        height: 156
+      alignment: 9
+      pivot: {x: 0.50000036, y: 0.23535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0b6d1aaa8dec870800000000000000
+      internalID: 8705133357124989132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_12
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 101
+        width: 299
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5121834, y: 0.23979777}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3dcbc03282855df0800000000000000
+      internalID: -192103913417355973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_18
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 778
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3badff4b58a22de30800000000000000
+      internalID: 4526727329216453299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_26
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 639
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4de7f3df0275b7d0800000000000000
+      internalID: -2903288972464100018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeBossDeath_27
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 640
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eea54d818b8717d0800000000000000
+      internalID: -2947734042553504026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e4adbd769eed69440905618bbe30a4d2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SlimeBossDeath_0: 3425165768543334321
+      SlimeBossDeath_1: -483354049045496357
+      SlimeBossDeath_10: 6435588550709374184
+      SlimeBossDeath_11: 8705133357124989132
+      SlimeBossDeath_12: -192103913417355973
+      SlimeBossDeath_13: 6682075493978118993
+      SlimeBossDeath_14: 1411919602678328818
+      SlimeBossDeath_15: -9149171955755149245
+      SlimeBossDeath_16: 3888253903848966424
+      SlimeBossDeath_17: 4388002424638314275
+      SlimeBossDeath_18: 4526727329216453299
+      SlimeBossDeath_19: -7516973610157200317
+      SlimeBossDeath_2: 8625383825558491991
+      SlimeBossDeath_20: 3543031489493921279
+      SlimeBossDeath_21: -6409086834833227243
+      SlimeBossDeath_22: -5705684121179688519
+      SlimeBossDeath_23: -2384351417916799109
+      SlimeBossDeath_24: -2872179657339556499
+      SlimeBossDeath_25: -7928429934714298013
+      SlimeBossDeath_26: -2903288972464100018
+      SlimeBossDeath_27: -2947734042553504026
+      SlimeBossDeath_28: -7087270559781646759
+      SlimeBossDeath_29: 3281658626190485872
+      SlimeBossDeath_3: -1898987092386913564
+      SlimeBossDeath_30: -5009056263241406548
+      SlimeBossDeath_31: 5609299433666704347
+      SlimeBossDeath_32: -3861850319575682731
+      SlimeBossDeath_33: -889950046919373707
+      SlimeBossDeath_34: -6960095208469704277
+      SlimeBossDeath_35: 7369225816458697409
+      SlimeBossDeath_36: -4728197893200644561
+      SlimeBossDeath_37: 7706205679621624087
+      SlimeBossDeath_38: 8968050551972441979
+      SlimeBossDeath_39: -8644073315129387471
+      SlimeBossDeath_4: -7647021371472656046
+      SlimeBossDeath_40: 6150339132366785361
+      SlimeBossDeath_41: 3928208163324916852
+      SlimeBossDeath_42: -1357968876703162703
+      SlimeBossDeath_43: -1151107164311006195
+      SlimeBossDeath_44: 7522856041667996051
+      SlimeBossDeath_45: -8870626080807410391
+      SlimeBossDeath_46: 7587229115741428579
+      SlimeBossDeath_47: 8793653236248400399
+      SlimeBossDeath_48: 706203424722048807
+      SlimeBossDeath_49: -1065183370554799386
+      SlimeBossDeath_5: -7478592861829728775
+      SlimeBossDeath_50: -7785956159614407776
+      SlimeBossDeath_51: 3052526142621116382
+      SlimeBossDeath_52: 1560806189068944509
+      SlimeBossDeath_53: -2104157804176498553
+      SlimeBossDeath_54: 2684209096637049444
+      SlimeBossDeath_55: -3577808287314138595
+      SlimeBossDeath_56: -2319589798212646934
+      SlimeBossDeath_57: -8449309846835062927
+      SlimeBossDeath_58: 556615707537889045
+      SlimeBossDeath_59: 2037177504016558832
+      SlimeBossDeath_6: -3945481497299200472
+      SlimeBossDeath_60: 1669539188448861268
+      SlimeBossDeath_61: 208554831
+      SlimeBossDeath_7: -1430527127719230134
+      SlimeBossDeath_8: -1583582328962549270
+      SlimeBossDeath_9: -60933828260051096
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

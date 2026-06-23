@@ -1,0 +1,1562 @@
+fileFormatVersion: 2
+guid: 17e7a5dc1c280f84d88d07d18a27b128
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1510595184248114247
+    second: ezscientist_panik_-export_0
+  - first:
+      213: -8843547661481970050
+    second: ezscientist_panik_-export_1
+  - first:
+      213: 2962179901764712898
+    second: ezscientist_panik_-export_2
+  - first:
+      213: 7603240712823303565
+    second: ezscientist_panik_-export_3
+  - first:
+      213: -5689522925520620660
+    second: ezscientist_panik_-export_4
+  - first:
+      213: -4835331081170221614
+    second: ezscientist_panik_-export_5
+  - first:
+      213: -1889702622577097138
+    second: ezscientist_panik_-export_6
+  - first:
+      213: -1948963544642628043
+    second: ezscientist_panik_-export_7
+  - first:
+      213: -6068992025788530239
+    second: ezscientist_panik_-export_8
+  - first:
+      213: -1713486672922409267
+    second: ezscientist_panik_-export_9
+  - first:
+      213: 1061951792850207186
+    second: ezscientist_panik_-export_10
+  - first:
+      213: -90004149495160684
+    second: ezscientist_panik_-export_11
+  - first:
+      213: 199433332506957293
+    second: ezscientist_panik_-export_12
+  - first:
+      213: 539632884102941135
+    second: ezscientist_panik_-export_13
+  - first:
+      213: 4021424865843396893
+    second: ezscientist_panik_-export_14
+  - first:
+      213: -7414928005864379351
+    second: ezscientist_panik_-export_15
+  - first:
+      213: -4222019429855851572
+    second: ezscientist_panik_-export_16
+  - first:
+      213: -5243887677794976527
+    second: ezscientist_panik_-export_17
+  - first:
+      213: -4223160550637246781
+    second: ezscientist_panik_-export_18
+  - first:
+      213: -5863558940882608758
+    second: ezscientist_panik_-export_19
+  - first:
+      213: -1866877200976803951
+    second: ezscientist_panik_-export_20
+  - first:
+      213: 5473266770689106949
+    second: ezscientist_panik_-export_21
+  - first:
+      213: 3412014207213275339
+    second: ezscientist_panik_-export_22
+  - first:
+      213: -4494051246865402019
+    second: ezscientist_panik_-export_23
+  - first:
+      213: -587374927313896047
+    second: ezscientist_panik_-export_24
+  - first:
+      213: 3558234286939630359
+    second: ezscientist_panik_-export_25
+  - first:
+      213: 6716069178613087745
+    second: ezscientist_panik_-export_26
+  - first:
+      213: -7397437714271034805
+    second: ezscientist_panik_-export_27
+  - first:
+      213: -5932322715844707237
+    second: ezscientist_panik_-export_28
+  - first:
+      213: -3222150347704893549
+    second: ezscientist_panik_-export_29
+  - first:
+      213: 4076949454391286051
+    second: ezscientist_panik_-export_30
+  - first:
+      213: 4891746378029469587
+    second: ezscientist_panik_-export_31
+  - first:
+      213: -6081379160274102379
+    second: ezscientist_panik_-export_32
+  - first:
+      213: -7032286108269883677
+    second: ezscientist_panik_-export_33
+  - first:
+      213: -7754912984831155201
+    second: ezscientist_panik_-export_34
+  - first:
+      213: 1325191850886359806
+    second: ezscientist_panik_-export_35
+  - first:
+      213: -2563423128505481482
+    second: ezscientist_panik_-export_36
+  - first:
+      213: -7751989690979272594
+    second: ezscientist_panik_-export_37
+  - first:
+      213: 4902784662101834970
+    second: ezscientist_panik_-export_38
+  - first:
+      213: 1378474393980294678
+    second: ezscientist_panik_-export_39
+  - first:
+      213: -4706338076701605064
+    second: ezscientist_panik_-export_40
+  - first:
+      213: -8087213421552659627
+    second: ezscientist_panik_-export_41
+  - first:
+      213: 2006227698515768304
+    second: ezscientist_panik_-export_42
+  - first:
+      213: 3805881365596934530
+    second: ezscientist_panik_-export_43
+  - first:
+      213: -6779372286663552249
+    second: ezscientist_panik_-export_44
+  - first:
+      213: -2930204147128024305
+    second: ezscientist_panik_-export_45
+  - first:
+      213: -1277979686491069927
+    second: ezscientist_panik_-export_46
+  - first:
+      213: 8335243969866515128
+    second: ezscientist_panik_-export_47
+  - first:
+      213: -1501080160026451448
+    second: ezscientist_panik_-export_48
+  - first:
+      213: -8341181164350467320
+    second: ezscientist_panik_-export_49
+  - first:
+      213: 5869133045204004750
+    second: ezscientist_panik_-export_50
+  - first:
+      213: 6436947995197093758
+    second: ezscientist_panik_-export_51
+  - first:
+      213: -7964181701361683251
+    second: ezscientist_panik_-export_52
+  - first:
+      213: -6892791040528303299
+    second: ezscientist_panik_-export_53
+  - first:
+      213: 7104450446215685952
+    second: ezscientist_panik_-export_54
+  - first:
+      213: -8063473688978242825
+    second: ezscientist_panik_-export_55
+  - first:
+      213: 8656461489516816290
+    second: ezscientist_panik_-export_56
+  - first:
+      213: 7060140212094956445
+    second: ezscientist_panik_-export_57
+  - first:
+      213: 2516358942788991553
+    second: ezscientist_panik_-export_58
+  - first:
+      213: 2629710958935405788
+    second: ezscientist_panik_-export_59
+  - first:
+      213: 8983767329784785046
+    second: ezscientist_panik_-export_60
+  - first:
+      213: -2548217892708963319
+    second: ezscientist_panik_-export_61
+  - first:
+      213: 5551212942946080130
+    second: ezscientist_panik_-export_62
+  - first:
+      213: 5055303181083737184
+    second: ezscientist_panik_-export_63
+  - first:
+      213: -6623489078102332279
+    second: ezscientist_panik_-export_64
+  - first:
+      213: 9214630528465570666
+    second: ezscientist_panik_-export_65
+  - first:
+      213: -876096991452831305
+    second: ezscientist_panik_-export_66
+  - first:
+      213: 9158107338635205494
+    second: ezscientist_panik_-export_67
+  - first:
+      213: -2815043111853669802
+    second: ezscientist_panik_-export_68
+  - first:
+      213: -6112335560845822075
+    second: ezscientist_panik_-export_69
+  - first:
+      213: 3196068974641133001
+    second: ezscientist_panik_-export_70
+  - first:
+      213: 8695252612634374663
+    second: ezscientist_panik_-export_71
+  - first:
+      213: 6852661339488673543
+    second: ezscientist_panik_-export_72
+  - first:
+      213: 4632291051421463637
+    second: ezscientist_panik_-export_73
+  - first:
+      213: 2106102252932477076
+    second: ezscientist_panik_-export_74
+  - first:
+      213: -4065189734067798313
+    second: ezscientist_panik_-export_75
+  - first:
+      213: 4146355969872374738
+    second: ezscientist_panik_-export_76
+  - first:
+      213: -6576791719588060995
+    second: ezscientist_panik_-export_77
+  - first:
+      213: -1399371057435162433
+    second: ezscientist_panik_-export_78
+  - first:
+      213: 1952625469376839024
+    second: ezscientist_panik_-export_79
+  - first:
+      213: -7019233618736874278
+    second: ezscientist_panik_-export_80
+  - first:
+      213: 6804873683901813899
+    second: ezscientist_panik_-export_81
+  - first:
+      213: -731919155667081587
+    second: ezscientist_panik_-export_82
+  - first:
+      213: 8884849163630643316
+    second: ezscientist_panik_-export_83
+  - first:
+      213: 8436735896125398508
+    second: ezscientist_panik_-export_84
+  - first:
+      213: 9079794679218638116
+    second: ezscientist_panik_-export_85
+  - first:
+      213: -321931784081803089
+    second: ezscientist_panik_-export_86
+  - first:
+      213: -3882690482388387607
+    second: ezscientist_panik_-export_87
+  - first:
+      213: 4350591291618826623
+    second: ezscientist_panik_-export_88
+  - first:
+      213: 3924965460652535521
+    second: ezscientist_panik_-export_89
+  - first:
+      213: -3384986243053724280
+    second: ezscientist_panik_-export_90
+  - first:
+      213: 7944525428067631873
+    second: ezscientist_panik_-export_91
+  - first:
+      213: 5471534589435316654
+    second: ezscientist_panik_-export_92
+  - first:
+      213: -560882168221792927
+    second: ezscientist_panik_-export_93
+  - first:
+      213: 7223106995183386942
+    second: ezscientist_panik_-export_94
+  - first:
+      213: -7820368990300151662
+    second: ezscientist_panik_-export_95
+  - first:
+      213: -828959978955340948
+    second: ezscientist_panik_-export_96
+  - first:
+      213: -4998279592814835364
+    second: ezscientist_panik_-export_97
+  - first:
+      213: 247550154328926806
+    second: ezscientist_panik_-export_98
+  - first:
+      213: -2254982720927070919
+    second: ezscientist_panik_-export_99
+  - first:
+      213: -4375224577180887708
+    second: ezscientist_panik_-export_100
+  - first:
+      213: -5003656176092745051
+    second: ezscientist_panik_-export_101
+  - first:
+      213: 1133250241036711438
+    second: ezscientist_panik_-export_102
+  - first:
+      213: 1492727136625081851
+    second: ezscientist_panik_-export_103
+  - first:
+      213: 8426578804619740081
+    second: ezscientist_panik_-export_104
+  - first:
+      213: 8469559737905462079
+    second: ezscientist_panik_-export_105
+  - first:
+      213: 2633242619540216304
+    second: ezscientist_panik_-export_106
+  - first:
+      213: -1727914082454018291
+    second: ezscientist_panik_-export_107
+  - first:
+      213: 7784260142986116068
+    second: ezscientist_panik_-export_108
+  - first:
+      213: -991057766571118986
+    second: ezscientist_panik_-export_109
+  - first:
+      213: 3570835525063322326
+    second: ezscientist_panik_-export_110
+  - first:
+      213: 7978973393567107355
+    second: ezscientist_panik_-export_111
+  - first:
+      213: 5710295694171034629
+    second: ezscientist_panik_-export_112
+  - first:
+      213: 7494600988296863889
+    second: ezscientist_panik_-export_113
+  - first:
+      213: 8621240889338204112
+    second: ezscientist_panik_-export_114
+  - first:
+      213: -8296077526589197690
+    second: ezscientist_panik_-export_115
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_6
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1890
+        width: 70
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e460b221a7d66c5e0800000000000000
+      internalID: -1889702622577097138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_8
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1889
+        width: 96
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1423e48eb96cba0800000000000000
+      internalID: -6068992025788530239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_12
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1890
+        width: 79
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5137c2f8784c200800000000000000
+      internalID: 199433332506957293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_13
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1884
+        width: 50
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5000012, y: 0.61941606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9431ebf392d7700800000000000000
+      internalID: 539632884102941135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_15
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 1880
+        width: 60
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cab5fb342e81990800000000000000
+      internalID: -7414928005864379351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_16
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 1877
+        width: 69
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb05a0a2bf5865c0800000000000000
+      internalID: -4222019429855851572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_18
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 1875
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6e2ddbad15465c0800000000000000
+      internalID: -4223160550637246781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_19
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 1871
+        width: 74
+        height: 78
+      alignment: 9
+      pivot: {x: 0.51428884, y: 0.6152359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d5021b53470aea0800000000000000
+      internalID: -5863558940882608758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_22
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 1859
+        width: 70
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8888508d8e95f20800000000000000
+      internalID: 3412014207213275339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_28
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 1857
+        width: 79
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c7815bbe72cada0800000000000000
+      internalID: -5932322715844707237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_29
+      rect:
+        serializedVersion: 2
+        x: 2171
+        y: 1859
+        width: 76
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ff528945f9843d0800000000000000
+      internalID: -3222150347704893549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_32
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1798
+        width: 78
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597166fcfd99a9ba0800000000000000
+      internalID: -6081379160274102379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_38
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1793
+        width: 83
+        height: 119
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4343672}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc30d29ca03a0440800000000000000
+      internalID: 4902784662101834970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_39
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 1788
+        width: 78
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616da296823512310800000000000000
+      internalID: 1378474393980294678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_41
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1794
+        width: 84
+        height: 111
+      alignment: 9
+      pivot: {x: 0.5055048, y: 0.45700374}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5531591bd3274cf80800000000000000
+      internalID: -8087213421552659627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_42
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1788
+        width: 66
+        height: 90
+      alignment: 9
+      pivot: {x: 0.50000095, y: 0.58496094}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3f49c567d87db10800000000000000
+      internalID: 2006227698515768304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_44
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 1781
+        width: 93
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7039a4de2d4dae1a0800000000000000
+      internalID: -6779372286663552249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_46
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1779
+        width: 86
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912e8840f34b34ee0800000000000000
+      internalID: -1277979686491069927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_47
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1775
+        width: 86
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b24c148a3cbca370800000000000000
+      internalID: 8335243969866515128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_53
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 1767
+        width: 78
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bb0567113e750a0800000000000000
+      internalID: -6892791040528303299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_56
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 1763
+        width: 83
+        height: 119
+      alignment: 9
+      pivot: {x: 0.41563913, y: 0.4338061}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7af7e5cdde12870800000000000000
+      internalID: 8656461489516816290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_58
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 1761
+        width: 82
+        height: 111
+      alignment: 9
+      pivot: {x: 0.51536745, y: 0.45930108}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ab0505027ebe220800000000000000
+      internalID: 2516358942788991553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_62
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1714
+        width: 54
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2851ad092ced90d40800000000000000
+      internalID: 5551212942946080130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_66
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1714
+        width: 67
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b16aa39d6a77d3f0800000000000000
+      internalID: -876096991452831305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_67
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1717
+        width: 54
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bdf3e4a12281f70800000000000000
+      internalID: 9158107338635205494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_69
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1708
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587fbc3213f9c2ba0800000000000000
+      internalID: -6112335560845822075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_72
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 1704
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f564a6e2b891f50800000000000000
+      internalID: 6852661339488673543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_73
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 1701
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55472381b24394040800000000000000
+      internalID: 4632291051421463637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_75
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 1699
+        width: 54
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7def254a97b8597c0800000000000000
+      internalID: -4065189734067798313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_77
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 1695
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db02930c6ca8ab4a0800000000000000
+      internalID: -6576791719588060995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_79
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 1683
+        width: 54
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d3699d48e191b10800000000000000
+      internalID: 1952625469376839024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_82
+      rect:
+        serializedVersion: 2
+        x: 2173
+        y: 1687
+        width: 54
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86e822e763b7d5f0800000000000000
+      internalID: -731919155667081587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_84
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 1681
+        width: 67
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced5758099e451570800000000000000
+      internalID: 8436735896125398508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_92
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1632
+        width: 46
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea90e8b38bbceeb40800000000000000
+      internalID: 5471534589435316654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_94
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1631
+        width: 67
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e318b8eda81ad3460800000000000000
+      internalID: 7223106995183386942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_97
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1632
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59003e313b82aab0800000000000000
+      internalID: -4998279592814835364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_98
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1626
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a6ed4cd897f6300800000000000000
+      internalID: 247550154328926806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_100
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 1622
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46513909d641843c0800000000000000
+      internalID: -4375224577180887708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_104
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 1617
+        width: 46
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b30231e6c831f470800000000000000
+      internalID: 8426578804619740081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_107
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 1619
+        width: 74
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07eee00c473508e0800000000000000
+      internalID: -1727914082454018291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_108
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 1613
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb3be57b5f370c60800000000000000
+      internalID: 7784260142986116068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_109
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 1601
+        width: 54
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ee2af463e0f32f0800000000000000
+      internalID: -991057766571118986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_114
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 1601
+        width: 68
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df831c59ecc4a770800000000000000
+      internalID: 8621240889338204112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezscientist_panik_-export_115
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 1599
+        width: 67
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682bc8ea1796edc80800000000000000
+      internalID: -8296077526589197690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3d46e91bf4db4c84c8b1ab7bb6900ce5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ezscientist_panik_-export_0: 1510595184248114247
+      ezscientist_panik_-export_1: -8843547661481970050
+      ezscientist_panik_-export_10: 1061951792850207186
+      ezscientist_panik_-export_100: -4375224577180887708
+      ezscientist_panik_-export_101: -5003656176092745051
+      ezscientist_panik_-export_102: 1133250241036711438
+      ezscientist_panik_-export_103: 1492727136625081851
+      ezscientist_panik_-export_104: 8426578804619740081
+      ezscientist_panik_-export_105: 8469559737905462079
+      ezscientist_panik_-export_106: 2633242619540216304
+      ezscientist_panik_-export_107: -1727914082454018291
+      ezscientist_panik_-export_108: 7784260142986116068
+      ezscientist_panik_-export_109: -991057766571118986
+      ezscientist_panik_-export_11: -90004149495160684
+      ezscientist_panik_-export_110: 3570835525063322326
+      ezscientist_panik_-export_111: 7978973393567107355
+      ezscientist_panik_-export_112: 5710295694171034629
+      ezscientist_panik_-export_113: 7494600988296863889
+      ezscientist_panik_-export_114: 8621240889338204112
+      ezscientist_panik_-export_115: -8296077526589197690
+      ezscientist_panik_-export_12: 199433332506957293
+      ezscientist_panik_-export_13: 539632884102941135
+      ezscientist_panik_-export_14: 4021424865843396893
+      ezscientist_panik_-export_15: -7414928005864379351
+      ezscientist_panik_-export_16: -4222019429855851572
+      ezscientist_panik_-export_17: -5243887677794976527
+      ezscientist_panik_-export_18: -4223160550637246781
+      ezscientist_panik_-export_19: -5863558940882608758
+      ezscientist_panik_-export_2: 2962179901764712898
+      ezscientist_panik_-export_20: -1866877200976803951
+      ezscientist_panik_-export_21: 5473266770689106949
+      ezscientist_panik_-export_22: 3412014207213275339
+      ezscientist_panik_-export_23: -4494051246865402019
+      ezscientist_panik_-export_24: -587374927313896047
+      ezscientist_panik_-export_25: 3558234286939630359
+      ezscientist_panik_-export_26: 6716069178613087745
+      ezscientist_panik_-export_27: -7397437714271034805
+      ezscientist_panik_-export_28: -5932322715844707237
+      ezscientist_panik_-export_29: -3222150347704893549
+      ezscientist_panik_-export_3: 7603240712823303565
+      ezscientist_panik_-export_30: 4076949454391286051
+      ezscientist_panik_-export_31: 4891746378029469587
+      ezscientist_panik_-export_32: -6081379160274102379
+      ezscientist_panik_-export_33: -7032286108269883677
+      ezscientist_panik_-export_34: -7754912984831155201
+      ezscientist_panik_-export_35: 1325191850886359806
+      ezscientist_panik_-export_36: -2563423128505481482
+      ezscientist_panik_-export_37: -7751989690979272594
+      ezscientist_panik_-export_38: 4902784662101834970
+      ezscientist_panik_-export_39: 1378474393980294678
+      ezscientist_panik_-export_4: -5689522925520620660
+      ezscientist_panik_-export_40: -4706338076701605064
+      ezscientist_panik_-export_41: -8087213421552659627
+      ezscientist_panik_-export_42: 2006227698515768304
+      ezscientist_panik_-export_43: 3805881365596934530
+      ezscientist_panik_-export_44: -6779372286663552249
+      ezscientist_panik_-export_45: -2930204147128024305
+      ezscientist_panik_-export_46: -1277979686491069927
+      ezscientist_panik_-export_47: 8335243969866515128
+      ezscientist_panik_-export_48: -1501080160026451448
+      ezscientist_panik_-export_49: -8341181164350467320
+      ezscientist_panik_-export_5: -4835331081170221614
+      ezscientist_panik_-export_50: 5869133045204004750
+      ezscientist_panik_-export_51: 6436947995197093758
+      ezscientist_panik_-export_52: -7964181701361683251
+      ezscientist_panik_-export_53: -6892791040528303299
+      ezscientist_panik_-export_54: 7104450446215685952
+      ezscientist_panik_-export_55: -8063473688978242825
+      ezscientist_panik_-export_56: 8656461489516816290
+      ezscientist_panik_-export_57: 7060140212094956445
+      ezscientist_panik_-export_58: 2516358942788991553
+      ezscientist_panik_-export_59: 2629710958935405788
+      ezscientist_panik_-export_6: -1889702622577097138
+      ezscientist_panik_-export_60: 8983767329784785046
+      ezscientist_panik_-export_61: -2548217892708963319
+      ezscientist_panik_-export_62: 5551212942946080130
+      ezscientist_panik_-export_63: 5055303181083737184
+      ezscientist_panik_-export_64: -6623489078102332279
+      ezscientist_panik_-export_65: 9214630528465570666
+      ezscientist_panik_-export_66: -876096991452831305
+      ezscientist_panik_-export_67: 9158107338635205494
+      ezscientist_panik_-export_68: -2815043111853669802
+      ezscientist_panik_-export_69: -6112335560845822075
+      ezscientist_panik_-export_7: -1948963544642628043
+      ezscientist_panik_-export_70: 3196068974641133001
+      ezscientist_panik_-export_71: 8695252612634374663
+      ezscientist_panik_-export_72: 6852661339488673543
+      ezscientist_panik_-export_73: 4632291051421463637
+      ezscientist_panik_-export_74: 2106102252932477076
+      ezscientist_panik_-export_75: -4065189734067798313
+      ezscientist_panik_-export_76: 4146355969872374738
+      ezscientist_panik_-export_77: -6576791719588060995
+      ezscientist_panik_-export_78: -1399371057435162433
+      ezscientist_panik_-export_79: 1952625469376839024
+      ezscientist_panik_-export_8: -6068992025788530239
+      ezscientist_panik_-export_80: -7019233618736874278
+      ezscientist_panik_-export_81: 6804873683901813899
+      ezscientist_panik_-export_82: -731919155667081587
+      ezscientist_panik_-export_83: 8884849163630643316
+      ezscientist_panik_-export_84: 8436735896125398508
+      ezscientist_panik_-export_85: 9079794679218638116
+      ezscientist_panik_-export_86: -321931784081803089
+      ezscientist_panik_-export_87: -3882690482388387607
+      ezscientist_panik_-export_88: 4350591291618826623
+      ezscientist_panik_-export_89: 3924965460652535521
+      ezscientist_panik_-export_9: -1713486672922409267
+      ezscientist_panik_-export_90: -3384986243053724280
+      ezscientist_panik_-export_91: 7944525428067631873
+      ezscientist_panik_-export_92: 5471534589435316654
+      ezscientist_panik_-export_93: -560882168221792927
+      ezscientist_panik_-export_94: 7223106995183386942
+      ezscientist_panik_-export_95: -7820368990300151662
+      ezscientist_panik_-export_96: -828959978955340948
+      ezscientist_panik_-export_97: -4998279592814835364
+      ezscientist_panik_-export_98: 247550154328926806
+      ezscientist_panik_-export_99: -2254982720927070919
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

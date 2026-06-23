@@ -1,0 +1,2236 @@
+fileFormatVersion: 2
+guid: 192861de7d2e92942b83fb64bf63a2e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3828635797410980338
+    second: "Zombie_C\u1EA7mG\u1EADy_0"
+  - first:
+      213: 7038640943653269594
+    second: "Zombie_C\u1EA7mG\u1EADy_1"
+  - first:
+      213: -939703132030685586
+    second: "Zombie_C\u1EA7mG\u1EADy_2"
+  - first:
+      213: -47691186477999992
+    second: "Zombie_C\u1EA7mG\u1EADy_3"
+  - first:
+      213: -8821345966428885732
+    second: "Zombie_C\u1EA7mG\u1EADy_4"
+  - first:
+      213: 2658407557500607217
+    second: "Zombie_C\u1EA7mG\u1EADy_5"
+  - first:
+      213: 7579197394046180215
+    second: "Zombie_C\u1EA7mG\u1EADy_6"
+  - first:
+      213: -6569484582714321277
+    second: "Zombie_C\u1EA7mG\u1EADy_7"
+  - first:
+      213: 8037257665241086380
+    second: "Zombie_C\u1EA7mG\u1EADy_8"
+  - first:
+      213: 4835953239748506866
+    second: "Zombie_C\u1EA7mG\u1EADy_9"
+  - first:
+      213: 7903445223659720034
+    second: "Zombie_C\u1EA7mG\u1EADy_10"
+  - first:
+      213: 6434894640469304307
+    second: "Zombie_C\u1EA7mG\u1EADy_11"
+  - first:
+      213: 3141298313678387324
+    second: "Zombie_C\u1EA7mG\u1EADy_12"
+  - first:
+      213: 1711301179953470030
+    second: "Zombie_C\u1EA7mG\u1EADy_13"
+  - first:
+      213: 4170987222669020107
+    second: "Zombie_C\u1EA7mG\u1EADy_14"
+  - first:
+      213: 3330589491706188430
+    second: "Zombie_C\u1EA7mG\u1EADy_15"
+  - first:
+      213: 1673795737039884794
+    second: "Zombie_C\u1EA7mG\u1EADy_16"
+  - first:
+      213: -8488987752277978590
+    second: "Zombie_C\u1EA7mG\u1EADy_17"
+  - first:
+      213: -1290219121388248746
+    second: "Zombie_C\u1EA7mG\u1EADy_18"
+  - first:
+      213: 5086024416585081149
+    second: "Zombie_C\u1EA7mG\u1EADy_19"
+  - first:
+      213: 2159575468033983227
+    second: "Zombie_C\u1EA7mG\u1EADy_20"
+  - first:
+      213: 7416634911797171272
+    second: "Zombie_C\u1EA7mG\u1EADy_21"
+  - first:
+      213: -3317419773742923464
+    second: "Zombie_C\u1EA7mG\u1EADy_22"
+  - first:
+      213: -5706894557825455889
+    second: "Zombie_C\u1EA7mG\u1EADy_23"
+  - first:
+      213: 2922336730102038093
+    second: "Zombie_C\u1EA7mG\u1EADy_24"
+  - first:
+      213: -3176287293767954181
+    second: "Zombie_C\u1EA7mG\u1EADy_25"
+  - first:
+      213: -6064167331056707586
+    second: "Zombie_C\u1EA7mG\u1EADy_26"
+  - first:
+      213: -3655885248829246132
+    second: "Zombie_C\u1EA7mG\u1EADy_27"
+  - first:
+      213: 2509664135265974076
+    second: "Zombie_C\u1EA7mG\u1EADy_28"
+  - first:
+      213: 6228769811827592469
+    second: "Zombie_C\u1EA7mG\u1EADy_29"
+  - first:
+      213: -766445132272560465
+    second: "Zombie_C\u1EA7mG\u1EADy_30"
+  - first:
+      213: 7692813616983366931
+    second: "Zombie_C\u1EA7mG\u1EADy_31"
+  - first:
+      213: 578437907144084541
+    second: "Zombie_C\u1EA7mG\u1EADy_32"
+  - first:
+      213: 230148463371606698
+    second: "Zombie_C\u1EA7mG\u1EADy_33"
+  - first:
+      213: -8300085441227621562
+    second: "Zombie_C\u1EA7mG\u1EADy_34"
+  - first:
+      213: -8029504502900148083
+    second: "Zombie_C\u1EA7mG\u1EADy_35"
+  - first:
+      213: -4600649067764373282
+    second: "Zombie_C\u1EA7mG\u1EADy_36"
+  - first:
+      213: 3715359525348566776
+    second: "Zombie_C\u1EA7mG\u1EADy_37"
+  - first:
+      213: -5440198558580998995
+    second: "Zombie_C\u1EA7mG\u1EADy_38"
+  - first:
+      213: -7566454834317951378
+    second: "Zombie_C\u1EA7mG\u1EADy_39"
+  - first:
+      213: 995043022115313850
+    second: "Zombie_C\u1EA7mG\u1EADy_40"
+  - first:
+      213: -666044906302906325
+    second: "Zombie_C\u1EA7mG\u1EADy_41"
+  - first:
+      213: -8647023691909316785
+    second: "Zombie_C\u1EA7mG\u1EADy_42"
+  - first:
+      213: 854393807379032632
+    second: "Zombie_C\u1EA7mG\u1EADy_43"
+  - first:
+      213: -3673892696101420246
+    second: "Zombie_C\u1EA7mG\u1EADy_44"
+  - first:
+      213: 7171612932651652887
+    second: "Zombie_C\u1EA7mG\u1EADy_45"
+  - first:
+      213: -5654781374781936616
+    second: "Zombie_C\u1EA7mG\u1EADy_46"
+  - first:
+      213: 6870636950368575317
+    second: "Zombie_C\u1EA7mG\u1EADy_47"
+  - first:
+      213: 7010047951449692778
+    second: "Zombie_C\u1EA7mG\u1EADy_48"
+  - first:
+      213: -8556012811063806657
+    second: "Zombie_C\u1EA7mG\u1EADy_49"
+  - first:
+      213: 3248141319191497311
+    second: "Zombie_C\u1EA7mG\u1EADy_50"
+  - first:
+      213: 6749661818516611467
+    second: "Zombie_C\u1EA7mG\u1EADy_51"
+  - first:
+      213: -2208480789395378102
+    second: "Zombie_C\u1EA7mG\u1EADy_52"
+  - first:
+      213: 365694318234011381
+    second: "Zombie_C\u1EA7mG\u1EADy_53"
+  - first:
+      213: -4478445257736288899
+    second: "Zombie_C\u1EA7mG\u1EADy_54"
+  - first:
+      213: 5641875251931331626
+    second: "Zombie_C\u1EA7mG\u1EADy_55"
+  - first:
+      213: 7705980094089151816
+    second: "Zombie_C\u1EA7mG\u1EADy_56"
+  - first:
+      213: -8123335669881080486
+    second: "Zombie_C\u1EA7mG\u1EADy_57"
+  - first:
+      213: 3791301494533083058
+    second: "Zombie_C\u1EA7mG\u1EADy_58"
+  - first:
+      213: -6039270127080562129
+    second: "Zombie_C\u1EA7mG\u1EADy_59"
+  - first:
+      213: 5657014325291629555
+    second: "Zombie_C\u1EA7mG\u1EADy_60"
+  - first:
+      213: -3052538399408548378
+    second: "Zombie_C\u1EA7mG\u1EADy_61"
+  - first:
+      213: 7914872665275369334
+    second: "Zombie_C\u1EA7mG\u1EADy_62"
+  - first:
+      213: 4955538667139865073
+    second: "Zombie_C\u1EA7mG\u1EADy_63"
+  - first:
+      213: -324211039338791769
+    second: "Zombie_C\u1EA7mG\u1EADy_64"
+  - first:
+      213: 1389792476368339014
+    second: "Zombie_C\u1EA7mG\u1EADy_65"
+  - first:
+      213: -8314400640358300875
+    second: "Zombie_C\u1EA7mG\u1EADy_66"
+  - first:
+      213: -6616156932407822527
+    second: "Zombie_C\u1EA7mG\u1EADy_67"
+  - first:
+      213: -1512245731959401899
+    second: "Zombie_C\u1EA7mG\u1EADy_68"
+  - first:
+      213: -61769099571402545
+    second: "Zombie_C\u1EA7mG\u1EADy_69"
+  - first:
+      213: 8436651190539777734
+    second: "Zombie_C\u1EA7mG\u1EADy_70"
+  - first:
+      213: 3848234722308555854
+    second: "Zombie_C\u1EA7mG\u1EADy_71"
+  - first:
+      213: -8937852511372164848
+    second: "Zombie_C\u1EA7mG\u1EADy_72"
+  - first:
+      213: -407705023953346738
+    second: "Zombie_C\u1EA7mG\u1EADy_73"
+  - first:
+      213: 471607330661703753
+    second: "Zombie_C\u1EA7mG\u1EADy_74"
+  - first:
+      213: -1252469168682411821
+    second: "Zombie_C\u1EA7mG\u1EADy_75"
+  - first:
+      213: -5310118587119474314
+    second: "Zombie_C\u1EA7mG\u1EADy_76"
+  - first:
+      213: -4796732983753198378
+    second: "Zombie_C\u1EA7mG\u1EADy_77"
+  - first:
+      213: -2567977866437985632
+    second: "Zombie_C\u1EA7mG\u1EADy_78"
+  - first:
+      213: -5589342580225589119
+    second: "Zombie_C\u1EA7mG\u1EADy_79"
+  - first:
+      213: -6500704909609853762
+    second: "Zombie_C\u1EA7mG\u1EADy_80"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_0"
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 3404
+        width: 98
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e59f8f604fddac0800000000000000
+      internalID: -3828635797410980338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_1"
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 3404
+        width: 94
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5039fb55a64ea160800000000000000
+      internalID: 7038640943653269594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_2"
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 3404
+        width: 108
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e2dfceaf085f2f0800000000000000
+      internalID: -939703132030685586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_3"
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 3404
+        width: 146
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888df0b5e11965ff0800000000000000
+      internalID: -47691186477999992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_4"
+      rect:
+        serializedVersion: 2
+        x: 2891
+        y: 3404
+        width: 110
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d6e2eb498449580800000000000000
+      internalID: -8821345966428885732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_5"
+      rect:
+        serializedVersion: 2
+        x: 3469
+        y: 3404
+        width: 42
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa9905b69f84e420800000000000000
+      internalID: 2658407557500607217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_6"
+      rect:
+        serializedVersion: 2
+        x: 4042
+        y: 3404
+        width: 81
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b50b2afd7be2960800000000000000
+      internalID: 7579197394046180215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_7"
+      rect:
+        serializedVersion: 2
+        x: 4575
+        y: 3386
+        width: 180
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38658e1249084d4a0800000000000000
+      internalID: -6569484582714321277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_8"
+      rect:
+        serializedVersion: 2
+        x: 4692
+        y: 3404
+        width: 61
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9faf863431a8f60800000000000000
+      internalID: 8037257665241086380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_9"
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 3034
+        width: 94
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4fb9d79d1cc1340800000000000000
+      internalID: 4835953239748506866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_10"
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 3034
+        width: 60
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26dcef18e8daead60800000000000000
+      internalID: 7903445223659720034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_11"
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 3034
+        width: 98
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3ec3cf4965d4950800000000000000
+      internalID: 6434894640469304307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_12"
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 3034
+        width: 134
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7875584c22289b20800000000000000
+      internalID: 3141298313678387324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_13"
+      rect:
+        serializedVersion: 2
+        x: 2905
+        y: 3034
+        width: 90
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a55d63b53cfb710800000000000000
+      internalID: 1711301179953470030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_14"
+      rect:
+        serializedVersion: 2
+        x: 3431
+        y: 3034
+        width: 72
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb41e9b7c252e930800000000000000
+      internalID: 4170987222669020107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_15"
+      rect:
+        serializedVersion: 2
+        x: 4042
+        y: 3034
+        width: 67
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82dbc91f71a83e20800000000000000
+      internalID: 3330589491706188430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_16"
+      rect:
+        serializedVersion: 2
+        x: 4575
+        y: 3022
+        width: 186
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af153dcca548a3710800000000000000
+      internalID: 1673795737039884794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_17"
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 2664
+        width: 88
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22254daad9e013a80800000000000000
+      internalID: -8488987752277978590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_18"
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 2664
+        width: 70
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651ac338b88381ee0800000000000000
+      internalID: -1290219121388248746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_19"
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 2664
+        width: 104
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31648d8240359640800000000000000
+      internalID: 5086024416585081149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_20"
+      rect:
+        serializedVersion: 2
+        x: 2269
+        y: 2664
+        width: 68
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf240dd327a58fd10800000000000000
+      internalID: 2159575468033983227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_21"
+      rect:
+        serializedVersion: 2
+        x: 2861
+        y: 2664
+        width: 114
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8445e62482e2de660800000000000000
+      internalID: 7416634911797171272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_22"
+      rect:
+        serializedVersion: 2
+        x: 3437
+        y: 2664
+        width: 66
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831423fca4826f1d0800000000000000
+      internalID: -3317419773742923464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_23"
+      rect:
+        serializedVersion: 2
+        x: 4057
+        y: 2664
+        width: 98
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe82436d2a90dc0b0800000000000000
+      internalID: -5706894557825455889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_24"
+      rect:
+        serializedVersion: 2
+        x: 4575
+        y: 2664
+        width: 178
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4efec7d5c93e8820800000000000000
+      internalID: 2922336730102038093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_25"
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 2294
+        width: 86
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0df56f88f8be3d0800000000000000
+      internalID: -3176287293767954181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_26"
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 2294
+        width: 66
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef716d511ffb7dba0800000000000000
+      internalID: -6064167331056707586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_27"
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 2294
+        width: 104
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4531f36cbfa34dc0800000000000000
+      internalID: -3655885248829246132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_28"
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 2294
+        width: 66
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37f018fb3e14d220800000000000000
+      internalID: 2509664135265974076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_29"
+      rect:
+        serializedVersion: 2
+        x: 2867
+        y: 2294
+        width: 70
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d09a57429017650800000000000000
+      internalID: 6228769811827592469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_30"
+      rect:
+        serializedVersion: 2
+        x: 3437
+        y: 2294
+        width: 66
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa61117863a0d55f0800000000000000
+      internalID: -766445132272560465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_31"
+      rect:
+        serializedVersion: 2
+        x: 4061
+        y: 2294
+        width: 84
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dd493f93d52ca60800000000000000
+      internalID: 7692813616983366931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_32"
+      rect:
+        serializedVersion: 2
+        x: 4575
+        y: 2294
+        width: 178
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c81fb3636070800800000000000000
+      internalID: 578437907144084541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_33"
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 1924
+        width: 88
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaadddcdec6a13300800000000000000
+      internalID: 230148463371606698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_34"
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1924
+        width: 44
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b7c36544c20dc80800000000000000
+      internalID: -8300085441227621562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_35"
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 1924
+        width: 120
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88bc3e5238719090800000000000000
+      internalID: -8029504502900148083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_36"
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 1924
+        width: 68
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed82ca35c063720c0800000000000000
+      internalID: -4600649067764373282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_37"
+      rect:
+        serializedVersion: 2
+        x: 2822
+        y: 1924
+        width: 95
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6e341bdcb9f8330800000000000000
+      internalID: 3715359525348566776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_38"
+      rect:
+        serializedVersion: 2
+        x: 3435
+        y: 1924
+        width: 72
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dacff200c388084b0800000000000000
+      internalID: -5440198558580998995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_39"
+      rect:
+        serializedVersion: 2
+        x: 4057
+        y: 1924
+        width: 78
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ef07fba6d8ef690800000000000000
+      internalID: -7566454834317951378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_40"
+      rect:
+        serializedVersion: 2
+        x: 4575
+        y: 1924
+        width: 178
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab81a6d4b5a1fcd00800000000000000
+      internalID: 995043022115313850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_41"
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1554
+        width: 88
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b206b53cfabb1c6f0800000000000000
+      internalID: -666044906302906325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_42"
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 1554
+        width: 48
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fbb5f14c99ff780800000000000000
+      internalID: -8647023691909316785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_43"
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 1554
+        width: 130
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83aee1b14aa6bdb00800000000000000
+      internalID: 854393807379032632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_44"
+      rect:
+        serializedVersion: 2
+        x: 2273
+        y: 1558
+        width: 76
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2309f9de06b30dc0800000000000000
+      internalID: -3673892696101420246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_45"
+      rect:
+        serializedVersion: 2
+        x: 2841
+        y: 1554
+        width: 82
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7179c4527ffa68360800000000000000
+      internalID: 7171612932651652887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_46"
+      rect:
+        serializedVersion: 2
+        x: 3437
+        y: 1554
+        width: 92
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ca0a9cc4e2681b0800000000000000
+      internalID: -5654781374781936616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_47"
+      rect:
+        serializedVersion: 2
+        x: 4057
+        y: 1554
+        width: 88
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f546777e7695f50800000000000000
+      internalID: 6870636950368575317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_48"
+      rect:
+        serializedVersion: 2
+        x: 4575
+        y: 1554
+        width: 178
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a1d949871b84160800000000000000
+      internalID: 7010047951449692778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_49"
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 1184
+        width: 94
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35b9d61eafe24980800000000000000
+      internalID: -8556012811063806657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_50"
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 1184
+        width: 60
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a8da60257b31d20800000000000000
+      internalID: 3248141319191497311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_51"
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 1184
+        width: 101
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8123b6a9ad9bad50800000000000000
+      internalID: 6749661818516611467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_52"
+      rect:
+        serializedVersion: 2
+        x: 2275
+        y: 1190
+        width: 70
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4070de4c66e951e0800000000000000
+      internalID: -2208480789395378102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_53"
+      rect:
+        serializedVersion: 2
+        x: 2865
+        y: 1184
+        width: 121
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f687be7b05331500800000000000000
+      internalID: 365694318234011381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_54"
+      rect:
+        serializedVersion: 2
+        x: 2986
+        y: 1224
+        width: 15
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75889214cd59d1c0800000000000000
+      internalID: -4478445257736288899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_55"
+      rect:
+        serializedVersion: 2
+        x: 3437
+        y: 1184
+        width: 94
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c3f6256a7fb4e40800000000000000
+      internalID: 5641875251931331626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_56"
+      rect:
+        serializedVersion: 2
+        x: 4029
+        y: 1184
+        width: 124
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8454a6a411421fa60800000000000000
+      internalID: 7705980094089151816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_57"
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 814
+        width: 94
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a557a7d5f3d144f80800000000000000
+      internalID: -8123335669881080486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_58"
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 814
+        width: 62
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf4d024f986d9430800000000000000
+      internalID: 3791301494533083058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_59"
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 814
+        width: 101
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f222cbc11d3303ca0800000000000000
+      internalID: -6039270127080562129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_60"
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 818
+        width: 84
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbbd448e80c18e40800000000000000
+      internalID: 5657014325291629555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_61"
+      rect:
+        serializedVersion: 2
+        x: 2865
+        y: 814
+        width: 122
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e59300bf7433a5d0800000000000000
+      internalID: -3052538399408548378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_62"
+      rect:
+        serializedVersion: 2
+        x: 3437
+        y: 814
+        width: 90
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677003811c647dd60800000000000000
+      internalID: 7914872665275369334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_63"
+      rect:
+        serializedVersion: 2
+        x: 4023
+        y: 809
+        width: 152
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f99595892c95c440800000000000000
+      internalID: 4955538667139865073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_64"
+      rect:
+        serializedVersion: 2
+        x: 4094
+        y: 814
+        width: 59
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac73f707cb208bf0800000000000000
+      internalID: -324211039338791769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_65"
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 444
+        width: 94
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6400271d4e8894310800000000000000
+      internalID: 1389792476368339014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_66"
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 444
+        width: 100
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533c92f4ba05d9c80800000000000000
+      internalID: -8314400640358300875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_67"
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 444
+        width: 99
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147f799e250be24a0800000000000000
+      internalID: -6616156932407822527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_68"
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 450
+        width: 82
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552957dd48c630be0800000000000000
+      internalID: -1512245731959401899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_69"
+      rect:
+        serializedVersion: 2
+        x: 2869
+        y: 444
+        width: 46
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc863f9c45d842ff0800000000000000
+      internalID: -61769099571402545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_70"
+      rect:
+        serializedVersion: 2
+        x: 3437
+        y: 444
+        width: 180
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6fff9fe81051570800000000000000
+      internalID: 8436651190539777734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_71"
+      rect:
+        serializedVersion: 2
+        x: 3985
+        y: 437
+        width: 173
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e448683571da76530800000000000000
+      internalID: 3848234722308555854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_72"
+      rect:
+        serializedVersion: 2
+        x: 4094
+        y: 444
+        width: 59
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01144d4ee7e56f380800000000000000
+      internalID: -8937852511372164848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_73"
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 74
+        width: 94
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f5e1ad07a875af0800000000000000
+      internalID: -407705023953346738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_74"
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 74
+        width: 104
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940af895e5c7b8600800000000000000
+      internalID: 471607330661703753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_75"
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 74
+        width: 99
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d85e8c4de55e9ee0800000000000000
+      internalID: -1252469168682411821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_76"
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 74
+        width: 76
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6796b8b774bae46b0800000000000000
+      internalID: -5310118587119474314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_77"
+      rect:
+        serializedVersion: 2
+        x: 2869
+        y: 74
+        width: 40
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4bdf4f3c49e6db0800000000000000
+      internalID: -4796732983753198378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_78"
+      rect:
+        serializedVersion: 2
+        x: 3437
+        y: 74
+        width: 90
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aaf5e77cb5bc5cd0800000000000000
+      internalID: -2567977866437985632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_79"
+      rect:
+        serializedVersion: 2
+        x: 3990
+        y: 69
+        width: 173
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18040b1798aae62b0800000000000000
+      internalID: -5589342580225589119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Zombie_C\u1EA7mG\u1EADy_80"
+      rect:
+        serializedVersion: 2
+        x: 4092
+        y: 74
+        width: 61
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc1111b35bd8c5a0800000000000000
+      internalID: -6500704909609853762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bd5a1c527aa65264da08e6a44c9d6f7e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Zombie_C\u1EA7mG\u1EADy_0": -3828635797410980338
+      "Zombie_C\u1EA7mG\u1EADy_1": 7038640943653269594
+      "Zombie_C\u1EA7mG\u1EADy_10": 7903445223659720034
+      "Zombie_C\u1EA7mG\u1EADy_11": 6434894640469304307
+      "Zombie_C\u1EA7mG\u1EADy_12": 3141298313678387324
+      "Zombie_C\u1EA7mG\u1EADy_13": 1711301179953470030
+      "Zombie_C\u1EA7mG\u1EADy_14": 4170987222669020107
+      "Zombie_C\u1EA7mG\u1EADy_15": 3330589491706188430
+      "Zombie_C\u1EA7mG\u1EADy_16": 1673795737039884794
+      "Zombie_C\u1EA7mG\u1EADy_17": -8488987752277978590
+      "Zombie_C\u1EA7mG\u1EADy_18": -1290219121388248746
+      "Zombie_C\u1EA7mG\u1EADy_19": 5086024416585081149
+      "Zombie_C\u1EA7mG\u1EADy_2": -939703132030685586
+      "Zombie_C\u1EA7mG\u1EADy_20": 2159575468033983227
+      "Zombie_C\u1EA7mG\u1EADy_21": 7416634911797171272
+      "Zombie_C\u1EA7mG\u1EADy_22": -3317419773742923464
+      "Zombie_C\u1EA7mG\u1EADy_23": -5706894557825455889
+      "Zombie_C\u1EA7mG\u1EADy_24": 2922336730102038093
+      "Zombie_C\u1EA7mG\u1EADy_25": -3176287293767954181
+      "Zombie_C\u1EA7mG\u1EADy_26": -6064167331056707586
+      "Zombie_C\u1EA7mG\u1EADy_27": -3655885248829246132
+      "Zombie_C\u1EA7mG\u1EADy_28": 2509664135265974076
+      "Zombie_C\u1EA7mG\u1EADy_29": 6228769811827592469
+      "Zombie_C\u1EA7mG\u1EADy_3": -47691186477999992
+      "Zombie_C\u1EA7mG\u1EADy_30": -766445132272560465
+      "Zombie_C\u1EA7mG\u1EADy_31": 7692813616983366931
+      "Zombie_C\u1EA7mG\u1EADy_32": 578437907144084541
+      "Zombie_C\u1EA7mG\u1EADy_33": 230148463371606698
+      "Zombie_C\u1EA7mG\u1EADy_34": -8300085441227621562
+      "Zombie_C\u1EA7mG\u1EADy_35": -8029504502900148083
+      "Zombie_C\u1EA7mG\u1EADy_36": -4600649067764373282
+      "Zombie_C\u1EA7mG\u1EADy_37": 3715359525348566776
+      "Zombie_C\u1EA7mG\u1EADy_38": -5440198558580998995
+      "Zombie_C\u1EA7mG\u1EADy_39": -7566454834317951378
+      "Zombie_C\u1EA7mG\u1EADy_4": -8821345966428885732
+      "Zombie_C\u1EA7mG\u1EADy_40": 995043022115313850
+      "Zombie_C\u1EA7mG\u1EADy_41": -666044906302906325
+      "Zombie_C\u1EA7mG\u1EADy_42": -8647023691909316785
+      "Zombie_C\u1EA7mG\u1EADy_43": 854393807379032632
+      "Zombie_C\u1EA7mG\u1EADy_44": -3673892696101420246
+      "Zombie_C\u1EA7mG\u1EADy_45": 7171612932651652887
+      "Zombie_C\u1EA7mG\u1EADy_46": -5654781374781936616
+      "Zombie_C\u1EA7mG\u1EADy_47": 6870636950368575317
+      "Zombie_C\u1EA7mG\u1EADy_48": 7010047951449692778
+      "Zombie_C\u1EA7mG\u1EADy_49": -8556012811063806657
+      "Zombie_C\u1EA7mG\u1EADy_5": 2658407557500607217
+      "Zombie_C\u1EA7mG\u1EADy_50": 3248141319191497311
+      "Zombie_C\u1EA7mG\u1EADy_51": 6749661818516611467
+      "Zombie_C\u1EA7mG\u1EADy_52": -2208480789395378102
+      "Zombie_C\u1EA7mG\u1EADy_53": 365694318234011381
+      "Zombie_C\u1EA7mG\u1EADy_54": -4478445257736288899
+      "Zombie_C\u1EA7mG\u1EADy_55": 5641875251931331626
+      "Zombie_C\u1EA7mG\u1EADy_56": 7705980094089151816
+      "Zombie_C\u1EA7mG\u1EADy_57": -8123335669881080486
+      "Zombie_C\u1EA7mG\u1EADy_58": 3791301494533083058
+      "Zombie_C\u1EA7mG\u1EADy_59": -6039270127080562129
+      "Zombie_C\u1EA7mG\u1EADy_6": 7579197394046180215
+      "Zombie_C\u1EA7mG\u1EADy_60": 5657014325291629555
+      "Zombie_C\u1EA7mG\u1EADy_61": -3052538399408548378
+      "Zombie_C\u1EA7mG\u1EADy_62": 7914872665275369334
+      "Zombie_C\u1EA7mG\u1EADy_63": 4955538667139865073
+      "Zombie_C\u1EA7mG\u1EADy_64": -324211039338791769
+      "Zombie_C\u1EA7mG\u1EADy_65": 1389792476368339014
+      "Zombie_C\u1EA7mG\u1EADy_66": -8314400640358300875
+      "Zombie_C\u1EA7mG\u1EADy_67": -6616156932407822527
+      "Zombie_C\u1EA7mG\u1EADy_68": -1512245731959401899
+      "Zombie_C\u1EA7mG\u1EADy_69": -61769099571402545
+      "Zombie_C\u1EA7mG\u1EADy_7": -6569484582714321277
+      "Zombie_C\u1EA7mG\u1EADy_70": 8436651190539777734
+      "Zombie_C\u1EA7mG\u1EADy_71": 3848234722308555854
+      "Zombie_C\u1EA7mG\u1EADy_72": -8937852511372164848
+      "Zombie_C\u1EA7mG\u1EADy_73": -407705023953346738
+      "Zombie_C\u1EA7mG\u1EADy_74": 471607330661703753
+      "Zombie_C\u1EA7mG\u1EADy_75": -1252469168682411821
+      "Zombie_C\u1EA7mG\u1EADy_76": -5310118587119474314
+      "Zombie_C\u1EA7mG\u1EADy_77": -4796732983753198378
+      "Zombie_C\u1EA7mG\u1EADy_78": -2567977866437985632
+      "Zombie_C\u1EA7mG\u1EADy_79": -5589342580225589119
+      "Zombie_C\u1EA7mG\u1EADy_8": 8037257665241086380
+      "Zombie_C\u1EA7mG\u1EADy_80": -6500704909609853762
+      "Zombie_C\u1EA7mG\u1EADy_9": 4835953239748506866
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

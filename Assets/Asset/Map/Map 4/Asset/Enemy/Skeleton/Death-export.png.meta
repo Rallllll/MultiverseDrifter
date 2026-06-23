@@ -1,0 +1,270 @@
+fileFormatVersion: 2
+guid: 2fe12d463ccfe564fa62313cd1cfd772
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3103083122143322500
+    second: Death-export_0
+  - first:
+      213: -863741490244797477
+    second: Death-export_1
+  - first:
+      213: 3539413852205904448
+    second: Death-export_2
+  - first:
+      213: 5392296022701929452
+    second: Death-export_3
+  - first:
+      213: -5792784261685100204
+    second: Death-export_4
+  - first:
+      213: 2269561508889488884
+    second: Death-export_5
+  - first:
+      213: -4746904299959512052
+    second: Death-export_6
+  - first:
+      213: 5412049459712578314
+    second: Death-export_7
+  - first:
+      213: -7308372082036056215
+    second: Death-export_8
+  - first:
+      213: -6211034585014707482
+    second: Death-export_9
+  - first:
+      213: 2452649561553006223
+    second: Death-export_10
+  - first:
+      213: -8947904225989983424
+    second: Death-export_11
+  - first:
+      213: 3710513586713159753
+    second: Death-export_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Death-export_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 47
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e132c5752afe4d0800000000000000
+      internalID: -3103083122143322500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death-export_6
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 48
+        width: 52
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5033966, y: 0.5767932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04932a70bb9f1eb0800000000000000
+      internalID: -4746904299959512052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death-export_11
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 48
+        width: 56
+        height: 27
+      alignment: 9
+      pivot: {x: 0.5035716, y: 0.96732545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04386a5b388a2d380800000000000000
+      internalID: -8947904225989983424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death-export_12
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 48
+        width: 58
+        height: 33
+      alignment: 9
+      pivot: {x: 0.5059404, y: 0.84110415}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9486c4ea2746e7330800000000000000
+      internalID: 3710513586713159753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1f6b82ef9ba9b394a8a615010af60274
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Death-export_0: -3103083122143322500
+      Death-export_1: -863741490244797477
+      Death-export_10: 2452649561553006223
+      Death-export_11: -8947904225989983424
+      Death-export_12: 3710513586713159753
+      Death-export_2: 3539413852205904448
+      Death-export_3: 5392296022701929452
+      Death-export_4: -5792784261685100204
+      Death-export_5: 2269561508889488884
+      Death-export_6: -4746904299959512052
+      Death-export_7: 5412049459712578314
+      Death-export_8: -7308372082036056215
+      Death-export_9: -6211034585014707482
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

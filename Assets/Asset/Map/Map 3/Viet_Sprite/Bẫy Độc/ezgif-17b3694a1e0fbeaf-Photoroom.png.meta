@@ -1,0 +1,525 @@
+fileFormatVersion: 2
+guid: b16ea13487347904ea003def73f954e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5317851405018679470
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_0
+  - first:
+      213: 8874192607452657145
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_1
+  - first:
+      213: -8028662802501487166
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_2
+  - first:
+      213: -6108504373109691375
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_3
+  - first:
+      213: -1902567949039398801
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_4
+  - first:
+      213: -3496067765227270149
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_5
+  - first:
+      213: -6553911744546131854
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_6
+  - first:
+      213: 483728332405215801
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_7
+  - first:
+      213: -4940952768883443424
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_8
+  - first:
+      213: 1424873743490713639
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_9
+  - first:
+      213: 1710700572370532933
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_10
+  - first:
+      213: -2367864483397966315
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_11
+  - first:
+      213: 1949295153190757863
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_12
+  - first:
+      213: -7983472036945940474
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_13
+  - first:
+      213: 6441752777039576224
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_14
+  - first:
+      213: -7761363644354215849
+    second: ezgif-17b3694a1e0fbeaf-Photoroom_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2110
+        width: 192
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 49}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257bc8382523336b0800000000000000
+      internalID: -5317851405018679470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1919
+        width: 192
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5fc93b827772b70800000000000000
+      internalID: 8874192607452657145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 2068
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5b18308b5749090800000000000000
+      internalID: -8028662802501487166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 2068
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c60eb03ab3a3ba0800000000000000
+      internalID: -6108504373109691375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1726
+        width: 192
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f609674d788b895e0800000000000000
+      internalID: -1902567949039398801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1534
+        width: 192
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff4fe6f3e87b7fc0800000000000000
+      internalID: -3496067765227270149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1343
+        width: 192
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27031111ef3db05a0800000000000000
+      internalID: -6553911744546131854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1151
+        width: 192
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9321eccfa5c86b600800000000000000
+      internalID: 483728332405215801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1115
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02938be82a53e6bb0800000000000000
+      internalID: -4940952768883443424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 958
+        width: 192
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7288b82de1b26c310800000000000000
+      internalID: 1424873743490713639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 767
+        width: 192
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54af33d5b11adb710800000000000000
+      internalID: 1710700572370532933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 574
+        width: 192
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516ecce3cc7a32fd0800000000000000
+      internalID: -2367864483397966315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 382
+        width: 192
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e563503d994d0b10800000000000000
+      internalID: 1949295153190757863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 192
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600b29b0b72053190800000000000000
+      internalID: -7983472036945940474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-17b3694a1e0fbeaf-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac74565504b56950800000000000000
+      internalID: 6441752777039576224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f5b95ea6e6d62274eb2985b0fb6954b0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ezgif-17b3694a1e0fbeaf-Photoroom_0: -5317851405018679470
+      ezgif-17b3694a1e0fbeaf-Photoroom_1: 8874192607452657145
+      ezgif-17b3694a1e0fbeaf-Photoroom_10: 1710700572370532933
+      ezgif-17b3694a1e0fbeaf-Photoroom_11: -2367864483397966315
+      ezgif-17b3694a1e0fbeaf-Photoroom_12: 1949295153190757863
+      ezgif-17b3694a1e0fbeaf-Photoroom_13: -7983472036945940474
+      ezgif-17b3694a1e0fbeaf-Photoroom_14: 6441752777039576224
+      ezgif-17b3694a1e0fbeaf-Photoroom_2: -8028662802501487166
+      ezgif-17b3694a1e0fbeaf-Photoroom_3: -6108504373109691375
+      ezgif-17b3694a1e0fbeaf-Photoroom_4: -1902567949039398801
+      ezgif-17b3694a1e0fbeaf-Photoroom_5: -3496067765227270149
+      ezgif-17b3694a1e0fbeaf-Photoroom_6: -6553911744546131854
+      ezgif-17b3694a1e0fbeaf-Photoroom_7: 483728332405215801
+      ezgif-17b3694a1e0fbeaf-Photoroom_8: -4940952768883443424
+      ezgif-17b3694a1e0fbeaf-Photoroom_9: 1424873743490713639
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Wall
+  - PlayerBullet
+  - Enemy
+  - Explosion
+  - PlayerFeet
+  - Destruct
+  - Surround
+  - Boss
+  - SkeletonBoss
+  - EnemyBullet
+  - Usb
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Obstacle
+  - 'Enemy  '
+  - Player
+  - Dashing
+  - Wall
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Water
+    uniqueID: 470544785
+    locked: 0
+  - name: Ground
+    uniqueID: 3984757287
+    locked: 0
+  - name: FixedWall
+    uniqueID: 3389623075
+    locked: 0
+  - name: InnerWall
+    uniqueID: 2275622449
+    locked: 0
+  - name: Decoration
+    uniqueID: 3444854595
+    locked: 0
+  - name: Border
+    uniqueID: 514188925
+    locked: 0
+  - name: Player
+    uniqueID: 3573487571
+    locked: 0
+  - name: Gun
+    uniqueID: 2956282009
+    locked: 0
+  - name: PlayerBullet
+    uniqueID: 414405531
+    locked: 0
+  - name: Enemy
+    uniqueID: 4280100613
+    locked: 0
+  - name: TopWall
+    uniqueID: 3618857607
+    locked: 0
+  - name: Wall
+    uniqueID: 889634883
+    locked: 0
+  - name: Blood
+    uniqueID: 2089125227
+    locked: 0
+  - name: Explosion
+    uniqueID: 3920431319
+    locked: 0
+  - name: UI
+    uniqueID: 1377897973
+    locked: 0
+  - name: Effect
+    uniqueID: 455885799
+    locked: 0
+  m_RenderingLayers:
+  - Default

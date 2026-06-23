@@ -1,0 +1,3159 @@
+fileFormatVersion: 2
+guid: a112cb0141bc6654099a5e9d91751073
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1715831639793782147
+    second: UI_Ballsy_0
+  - first:
+      213: -343252314656097051
+    second: UI_Ballsy_1
+  - first:
+      213: 8399473126775937217
+    second: UI_Ballsy_2
+  - first:
+      213: -5196848044939217495
+    second: UI_Ballsy_3
+  - first:
+      213: 1871473854262974402
+    second: UI_Ballsy_4
+  - first:
+      213: 5414695981963845926
+    second: UI_Ballsy_5
+  - first:
+      213: 4641171923649546783
+    second: UI_Ballsy_6
+  - first:
+      213: -475494755203566690
+    second: UI_Ballsy_7
+  - first:
+      213: 1541155860099960371
+    second: UI_Ballsy_8
+  - first:
+      213: 4851096534166059152
+    second: UI_Ballsy_9
+  - first:
+      213: -7573265217270178322
+    second: UI_Ballsy_10
+  - first:
+      213: -7051329571996982448
+    second: UI_Ballsy_11
+  - first:
+      213: 965654610259283023
+    second: UI_Ballsy_12
+  - first:
+      213: -3979991613652520107
+    second: UI_Ballsy_13
+  - first:
+      213: 8275688245364286883
+    second: UI_Ballsy_14
+  - first:
+      213: 2402990281691822230
+    second: UI_Ballsy_15
+  - first:
+      213: 7017445392441971021
+    second: UI_Ballsy_16
+  - first:
+      213: 7581974848902742624
+    second: UI_Ballsy_17
+  - first:
+      213: 6272274283232291199
+    second: UI_Ballsy_18
+  - first:
+      213: 8004417582205648107
+    second: UI_Ballsy_19
+  - first:
+      213: 8015017500297989125
+    second: UI_Ballsy_20
+  - first:
+      213: 4849353111892113262
+    second: UI_Ballsy_21
+  - first:
+      213: 4148431093926161460
+    second: UI_Ballsy_22
+  - first:
+      213: 6712682478980895235
+    second: UI_Ballsy_23
+  - first:
+      213: 1308464208555762586
+    second: UI_Ballsy_24
+  - first:
+      213: -5904690870140955480
+    second: UI_Ballsy_25
+  - first:
+      213: -8882688842705006513
+    second: UI_Ballsy_26
+  - first:
+      213: -2075823135892100582
+    second: UI_Ballsy_27
+  - first:
+      213: -3574888761913014680
+    second: UI_Ballsy_28
+  - first:
+      213: -7314973655764811252
+    second: UI_Ballsy_29
+  - first:
+      213: -1518364987346010435
+    second: UI_Ballsy_30
+  - first:
+      213: -4533539724347307144
+    second: UI_Ballsy_31
+  - first:
+      213: -7622331502278113457
+    second: UI_Ballsy_32
+  - first:
+      213: 1190018348505093812
+    second: UI_Ballsy_33
+  - first:
+      213: -2207652517419551633
+    second: UI_Ballsy_34
+  - first:
+      213: -3180236505367775541
+    second: UI_Ballsy_35
+  - first:
+      213: -5641317609071222779
+    second: UI_Ballsy_36
+  - first:
+      213: 2047304099393263597
+    second: UI_Ballsy_37
+  - first:
+      213: -9175837798727079583
+    second: UI_Ballsy_38
+  - first:
+      213: 6306848872223903334
+    second: UI_Ballsy_39
+  - first:
+      213: 4190290825343957275
+    second: UI_Ballsy_40
+  - first:
+      213: -8599726332935074982
+    second: UI_Ballsy_41
+  - first:
+      213: 4408285520606419995
+    second: UI_Ballsy_42
+  - first:
+      213: 4033080052922734112
+    second: UI_Ballsy_43
+  - first:
+      213: -8014222450801347945
+    second: UI_Ballsy_44
+  - first:
+      213: -2976764300109475062
+    second: UI_Ballsy_45
+  - first:
+      213: -6914422684626926724
+    second: UI_Ballsy_46
+  - first:
+      213: 3914565508843668669
+    second: UI_Ballsy_47
+  - first:
+      213: 4252402839357656162
+    second: UI_Ballsy_48
+  - first:
+      213: 7761917139330458626
+    second: UI_Ballsy_49
+  - first:
+      213: -9161613953668118129
+    second: UI_Ballsy_50
+  - first:
+      213: 5112007475065342867
+    second: UI_Ballsy_51
+  - first:
+      213: 6029318920484377762
+    second: UI_Ballsy_52
+  - first:
+      213: -182210965418532881
+    second: UI_Ballsy_53
+  - first:
+      213: -966260062121439390
+    second: UI_Ballsy_54
+  - first:
+      213: -4996706134274473938
+    second: UI_Ballsy_55
+  - first:
+      213: 6491410812123468904
+    second: UI_Ballsy_56
+  - first:
+      213: 1338829521966448821
+    second: UI_Ballsy_57
+  - first:
+      213: -5297423787006011982
+    second: UI_Ballsy_58
+  - first:
+      213: -8335486907061609500
+    second: UI_Ballsy_59
+  - first:
+      213: -1181131984287563747
+    second: UI_Ballsy_60
+  - first:
+      213: 4696994211839841817
+    second: UI_Ballsy_61
+  - first:
+      213: 7977913092962634032
+    second: UI_Ballsy_62
+  - first:
+      213: 586764554372717694
+    second: UI_Ballsy_63
+  - first:
+      213: 2729469824607484094
+    second: UI_Ballsy_64
+  - first:
+      213: -6707162380912468440
+    second: UI_Ballsy_65
+  - first:
+      213: -4338022399872223176
+    second: UI_Ballsy_66
+  - first:
+      213: 5932118240200252421
+    second: UI_Ballsy_67
+  - first:
+      213: -2168482661852095862
+    second: UI_Ballsy_68
+  - first:
+      213: -4068245953494417445
+    second: UI_Ballsy_69
+  - first:
+      213: -5332003821724544215
+    second: UI_Ballsy_70
+  - first:
+      213: 4975336878019754447
+    second: UI_Ballsy_71
+  - first:
+      213: -4185996839941108357
+    second: UI_Ballsy_72
+  - first:
+      213: 5990377883723640190
+    second: UI_Ballsy_73
+  - first:
+      213: -2892939809149711648
+    second: UI_Ballsy_74
+  - first:
+      213: -5230947971217890254
+    second: UI_Ballsy_75
+  - first:
+      213: 149705473875973819
+    second: UI_Ballsy_76
+  - first:
+      213: 7570555342956792936
+    second: UI_Ballsy_77
+  - first:
+      213: 6288042015585685691
+    second: UI_Ballsy_78
+  - first:
+      213: 5829553223827257361
+    second: UI_Ballsy_79
+  - first:
+      213: 7471140967412285204
+    second: UI_Ballsy_80
+  - first:
+      213: -4090909740731374640
+    second: UI_Ballsy_81
+  - first:
+      213: -4633745422241807136
+    second: UI_Ballsy_82
+  - first:
+      213: -2330515790988487331
+    second: UI_Ballsy_83
+  - first:
+      213: -6761512654658976537
+    second: UI_Ballsy_84
+  - first:
+      213: -1986835834147390645
+    second: UI_Ballsy_85
+  - first:
+      213: 5851378188394901106
+    second: UI_Ballsy_86
+  - first:
+      213: 9072831069845045440
+    second: UI_Ballsy_87
+  - first:
+      213: -3308709366791751525
+    second: UI_Ballsy_88
+  - first:
+      213: -5155293214667965660
+    second: UI_Ballsy_89
+  - first:
+      213: 6254931599060046949
+    second: UI_Ballsy_90
+  - first:
+      213: 4234809785225144798
+    second: UI_Ballsy_91
+  - first:
+      213: 1705324703098199958
+    second: UI_Ballsy_92
+  - first:
+      213: -6968742879937054950
+    second: UI_Ballsy_93
+  - first:
+      213: 3580861642610018906
+    second: UI_Ballsy_94
+  - first:
+      213: 3316213919037607505
+    second: UI_Ballsy_95
+  - first:
+      213: -5613791296370504880
+    second: UI_Ballsy_96
+  - first:
+      213: 975634581006511829
+    second: UI_Ballsy_97
+  - first:
+      213: 4852952720176105313
+    second: UI_Ballsy_98
+  - first:
+      213: -1597245876014822474
+    second: UI_Ballsy_99
+  - first:
+      213: -5010730022647438397
+    second: UI_Ballsy_100
+  - first:
+      213: -1541862083490432066
+    second: UI_Ballsy_101
+  - first:
+      213: 8108912763315182807
+    second: UI_Ballsy_102
+  - first:
+      213: -6155654880226173340
+    second: UI_Ballsy_103
+  - first:
+      213: -7851924953819224766
+    second: UI_Ballsy_104
+  - first:
+      213: -5429784981544189621
+    second: UI_Ballsy_105
+  - first:
+      213: -7102423818704847687
+    second: UI_Ballsy_106
+  - first:
+      213: -762425839020153290
+    second: UI_Ballsy_107
+  - first:
+      213: -6843039717646233950
+    second: UI_Ballsy_108
+  - first:
+      213: 6885916817698018626
+    second: UI_Ballsy_109
+  - first:
+      213: 7545199946277828187
+    second: UI_Ballsy_110
+  - first:
+      213: 6519964160882199274
+    second: UI_Ballsy_111
+  - first:
+      213: -1762461093654582801
+    second: UI_Ballsy_112
+  - first:
+      213: -4189397280884361068
+    second: UI_Ballsy_113
+  - first:
+      213: 1993175694079815161
+    second: UI_Ballsy_114
+  - first:
+      213: 6133873563358441490
+    second: UI_Ballsy_115
+  - first:
+      213: 7199267176152492168
+    second: UI_Ballsy_116
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_Ballsy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 187
+        width: 48
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dc84819cbdfc710800000000000000
+      internalID: 1715831639793782147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 240
+        width: 173
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecb794a6d58c3bf0800000000000000
+      internalID: -343252314656097051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_2
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 259
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c85be57e4ce09470800000000000000
+      internalID: 8399473126775937217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_3
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 215
+        width: 82
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5f6b9bc3611e7b0800000000000000
+      internalID: -5196848044939217495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_4
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 219
+        width: 78
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c796c11e8fc8f910800000000000000
+      internalID: 1871473854262974402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_5
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 251
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621a0bbae4dd42b40800000000000000
+      internalID: 5414695981963845926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_6
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 265
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ac5aa4641c86040800000000000000
+      internalID: 4641171923649546783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_7
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 157
+        width: 37
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93b7871a04b669f0800000000000000
+      internalID: -475494755203566690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_8
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 230
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e05c0e619436510800000000000000
+      internalID: 1541155860099960371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_9
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 210
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098b81a789e825340800000000000000
+      internalID: 4851096534166059152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_10
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 210
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed1ac6e86b56e690800000000000000
+      internalID: -7573265217270178322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_11
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 194
+        width: 82
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053a9e22d15a42e90800000000000000
+      internalID: -7051329571996982448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_12
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 178
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c093470c1b66d00800000000000000
+      internalID: 965654610259283023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553353bd6ba34c8c0800000000000000
+      internalID: -3979991613652520107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_14
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a560d8dc9629d270800000000000000
+      internalID: 8275688245364286883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_15
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 192
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698f4fafde2295120800000000000000
+      internalID: 2402990281691822230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_16
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 197
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4194378769f26160800000000000000
+      internalID: 7017445392441971021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_17
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 197
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0624bcc34f5983960800000000000000
+      internalID: 7581974848902742624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_18
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 144
+        width: 60
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79e0e98a389b0750800000000000000
+      internalID: 6272274283232291199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_19
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 170
+        width: 38
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec324db167651f60800000000000000
+      internalID: 8004417582205648107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_20
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 161
+        width: 56
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c0dcd73ff0b3f60800000000000000
+      internalID: 8015017500297989125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_21
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 150
+        width: 56
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67b3c856fc5c4340800000000000000
+      internalID: 4849353111892113262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_22
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 179
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c67a0c910329930800000000000000
+      internalID: 4148431093926161460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_23
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 179
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30215a9362d382d50800000000000000
+      internalID: 6712682478980895235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 167
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a936740e349982210800000000000000
+      internalID: 1308464208555762586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_25
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 167
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a491c020f25e0ea0800000000000000
+      internalID: -5904690870140955480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_26
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 153
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f401e306f895ab480800000000000000
+      internalID: -8882688842705006513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_27
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 164
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a2d982bd13133e0800000000000000
+      internalID: -2075823135892100582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_28
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 164
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86683a29c91736ec0800000000000000
+      internalID: -3574888761913014680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_29
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 161
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c024cca673efb7a90800000000000000
+      internalID: -7314973655764811252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_30
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 164
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbeb9d1b61fadeae0800000000000000
+      internalID: -1518364987346010435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_31
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 164
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b0823f3a1a511c0800000000000000
+      internalID: -4533539724347307144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47817e22e9083690800000000000000
+      internalID: -7622331502278113457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_33
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 144
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6d7da026bc38010800000000000000
+      internalID: 1190018348505093812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_34
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 147
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64f5b76bb7dc51e0800000000000000
+      internalID: -2207652517419551633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_35
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 147
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6f2db7fb78dd3d0800000000000000
+      internalID: -3180236505367775541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_36
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 136
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5006726068306b1b0800000000000000
+      internalID: -5641317609071222779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_37
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 137
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de759873b3c796c10800000000000000
+      internalID: 2047304099393263597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_38
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 137
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16925424320e8a080800000000000000
+      internalID: -9175837798727079583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_39
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 138
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e8af852ad668750800000000000000
+      internalID: 6306848872223903334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_40
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 137
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b197436fd47e62a30800000000000000
+      internalID: 4190290825343957275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_41
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 133
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b05d7a672a7a880800000000000000
+      internalID: -8599726332935074982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_42
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 147
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c5e3c23506d2d30800000000000000
+      internalID: 4408285520606419995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_43
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 147
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0265c21a0f068f730800000000000000
+      internalID: 4033080052922734112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 101
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79276056423c7c090800000000000000
+      internalID: -8014222450801347945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_45
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 115
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0319eff3a860b6d0800000000000000
+      internalID: -2976764300109475062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_46
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 111
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73c8e7d3390b00a0800000000000000
+      internalID: -6914422684626926724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_47
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 129
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db48f9c0794535630800000000000000
+      internalID: 3914565508843668669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_48
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 129
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c86c92ad1930b30800000000000000
+      internalID: 4252402839357656162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_49
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 122
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204eec9838ed7bb60800000000000000
+      internalID: 7761917139330458626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_50
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 133
+        width: 32
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89895246a86bd080800000000000000
+      internalID: -9161613953668118129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_51
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 121
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b4968c6bf71f640800000000000000
+      internalID: 5112007475065342867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_52
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 132
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4530d0d917ca350800000000000000
+      internalID: 6029318920484377762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_53
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 132
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef1c04a718a87df0800000000000000
+      internalID: -182210965418532881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_54
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 114
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fca9cc7972792f0800000000000000
+      internalID: -966260062121439390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_55
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 114
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e200e8b9e3228aab0800000000000000
+      internalID: -4996706134274473938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_56
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 106
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864dfbb9dbf161a50800000000000000
+      internalID: 6491410812123468904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_57
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 105
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0cd975b5a749210800000000000000
+      internalID: 1338829521966448821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_58
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 106
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b55dc6f125cb76b0800000000000000
+      internalID: -5297423787006011982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_59
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 106
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb5ca242d6625c80800000000000000
+      internalID: -8335486907061609500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_60
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 106
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1000bbd7b6cb9fe0800000000000000
+      internalID: -1181131984287563747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_61
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 101
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91697c499531f2140800000000000000
+      internalID: 4696994211839841817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_62
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 117
+        width: 32
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039c9f270bd37be60800000000000000
+      internalID: 7977913092962634032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_63
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 100
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c1d2ed04b942800800000000000000
+      internalID: 586764554372717694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_64
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 4
+        width: 182
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb870e8185601e520800000000000000
+      internalID: 2729469824607484094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_65
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 99
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e59d2c95f5be2a0800000000000000
+      internalID: -6707162380912468440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_66
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 100
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838bde37c9f3cc3c0800000000000000
+      internalID: -4338022399872223176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_67
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 98
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c50c81c1e135250800000000000000
+      internalID: 5932118240200252421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_68
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 99
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a56b6128008e1e0800000000000000
+      internalID: -2168482661852095862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_69
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 72
+        width: 7
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf7b0b1cdfaa87c0800000000000000
+      internalID: -4068245953494417445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_70
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 72
+        width: 7
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923551936cae006b0800000000000000
+      internalID: -5332003821724544215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_71
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 80
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9b444b782fb0540800000000000000
+      internalID: 4975336878019754447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_72
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 80
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d076c6d0a58e5c0800000000000000
+      internalID: -4185996839941108357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_73
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 80
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d24b562f8122350800000000000000
+      internalID: 5990377883723640190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_74
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 80
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea8b0f22963ad7d0800000000000000
+      internalID: -2892939809149711648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_75
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 80
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234e101f880f767b0800000000000000
+      internalID: -5230947971217890254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_76
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 81
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb61f47d55cd31200800000000000000
+      internalID: 149705473875973819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_77
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 79
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c006159f3001960800000000000000
+      internalID: 7570555342956792936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_78
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb057bfc5ec934750800000000000000
+      internalID: 6288042015585685691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_79
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 82
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118f47155cbb6e050800000000000000
+      internalID: 5829553223827257361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_80
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 63
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f3a754023dea760800000000000000
+      internalID: 7471140967412285204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_81
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 82
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3658fe34b2a37c0800000000000000
+      internalID: -4090909740731374640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_82
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 81
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e44fafc611a1bfb0800000000000000
+      internalID: -4633745422241807136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_83
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 65
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5551b65c3858afd0800000000000000
+      internalID: -2330515790988487331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_84
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 82
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e44eba80184a22a0800000000000000
+      internalID: -6761512654658976537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_85
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 81
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bb0a6e5575d64e0800000000000000
+      internalID: -1986835834147390645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_86
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 80
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e2fbdd575443150800000000000000
+      internalID: 5851378188394901106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_87
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 72
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0cd31c9cb29ed70800000000000000
+      internalID: 9072831069845045440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_88
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 80
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98be577c5a1512d0800000000000000
+      internalID: -3308709366791751525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_89
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 69
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bfbba9228b478b0800000000000000
+      internalID: -5155293214667965660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_90
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 68
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5641758362bfdc650800000000000000
+      internalID: 6254931599060046949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_91
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 64
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed961bb001115ca30800000000000000
+      internalID: 4234809785225144798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_92
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 63
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fddd248c78aa710800000000000000
+      internalID: 1705324703098199958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_93
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 66
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17b15ec54d0a4f90800000000000000
+      internalID: -6968742879937054950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_94
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 64
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a879511b6c1b130800000000000000
+      internalID: 3580861642610018906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_95
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 66
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e41734dfe850e20800000000000000
+      internalID: 3316213919037607505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_96
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 72
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b08a02f8ec712b0800000000000000
+      internalID: -5613791296370504880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_97
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 67
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5deea777b762a8d00800000000000000
+      internalID: 975634581006511829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_98
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 66
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167ccd579c6295340800000000000000
+      internalID: 4852952720176105313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_99
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 65
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbcd2d965175d9e0800000000000000
+      internalID: -1597245876014822474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_100
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 68
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3e6b6a79f467ab0800000000000000
+      internalID: -5010730022647438397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_101
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 65
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbb8ecaa943a9ae0800000000000000
+      internalID: -1541862083490432066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_102
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 67
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc58040235a88070800000000000000
+      internalID: 8108912763315182807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_103
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 48
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e18302088b29aa0800000000000000
+      internalID: -6155654880226173340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_104
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 48
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24564941bdb580390800000000000000
+      internalID: -7851924953819224766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_105
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 5
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41ce48d35785a4b0800000000000000
+      internalID: -5429784981544189621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_106
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 50
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcf2d9ca2f1f6d90800000000000000
+      internalID: -7102423818704847687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_107
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 47
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636ef992db15b65f0800000000000000
+      internalID: -762425839020153290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_108
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 49
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae8ecdf1a3a801a0800000000000000
+      internalID: -6843039717646233950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_109
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 53
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24557cfccd0bf8f50800000000000000
+      internalID: 6885916817698018626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_110
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 49
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56bf2dff5fe5b860800000000000000
+      internalID: 7545199946277828187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_111
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea49ad2cd09b7a50800000000000000
+      internalID: 6519964160882199274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_112
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 51
+        width: 78
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9a54629fa7a87e0800000000000000
+      internalID: -1762461093654582801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_113
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 6
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49876e19e554cd5c0800000000000000
+      internalID: -4189397280884361068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_114
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 33
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fde194cbbe29ab10800000000000000
+      internalID: 1993175694079815161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_115
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 12
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210b329d185ef1550800000000000000
+      internalID: 6133873563358441490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Ballsy_116
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 5
+        width: 104
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888e2b57a5fe8e360800000000000000
+      internalID: 7199267176152492168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UI_Ballsy_0: 1715831639793782147
+      UI_Ballsy_1: -343252314656097051
+      UI_Ballsy_10: -7573265217270178322
+      UI_Ballsy_100: -5010730022647438397
+      UI_Ballsy_101: -1541862083490432066
+      UI_Ballsy_102: 8108912763315182807
+      UI_Ballsy_103: -6155654880226173340
+      UI_Ballsy_104: -7851924953819224766
+      UI_Ballsy_105: -5429784981544189621
+      UI_Ballsy_106: -7102423818704847687
+      UI_Ballsy_107: -762425839020153290
+      UI_Ballsy_108: -6843039717646233950
+      UI_Ballsy_109: 6885916817698018626
+      UI_Ballsy_11: -7051329571996982448
+      UI_Ballsy_110: 7545199946277828187
+      UI_Ballsy_111: 6519964160882199274
+      UI_Ballsy_112: -1762461093654582801
+      UI_Ballsy_113: -4189397280884361068
+      UI_Ballsy_114: 1993175694079815161
+      UI_Ballsy_115: 6133873563358441490
+      UI_Ballsy_116: 7199267176152492168
+      UI_Ballsy_12: 965654610259283023
+      UI_Ballsy_13: -3979991613652520107
+      UI_Ballsy_14: 8275688245364286883
+      UI_Ballsy_15: 2402990281691822230
+      UI_Ballsy_16: 7017445392441971021
+      UI_Ballsy_17: 7581974848902742624
+      UI_Ballsy_18: 6272274283232291199
+      UI_Ballsy_19: 8004417582205648107
+      UI_Ballsy_2: 8399473126775937217
+      UI_Ballsy_20: 8015017500297989125
+      UI_Ballsy_21: 4849353111892113262
+      UI_Ballsy_22: 4148431093926161460
+      UI_Ballsy_23: 6712682478980895235
+      UI_Ballsy_24: 1308464208555762586
+      UI_Ballsy_25: -5904690870140955480
+      UI_Ballsy_26: -8882688842705006513
+      UI_Ballsy_27: -2075823135892100582
+      UI_Ballsy_28: -3574888761913014680
+      UI_Ballsy_29: -7314973655764811252
+      UI_Ballsy_3: -5196848044939217495
+      UI_Ballsy_30: -1518364987346010435
+      UI_Ballsy_31: -4533539724347307144
+      UI_Ballsy_32: -7622331502278113457
+      UI_Ballsy_33: 1190018348505093812
+      UI_Ballsy_34: -2207652517419551633
+      UI_Ballsy_35: -3180236505367775541
+      UI_Ballsy_36: -5641317609071222779
+      UI_Ballsy_37: 2047304099393263597
+      UI_Ballsy_38: -9175837798727079583
+      UI_Ballsy_39: 6306848872223903334
+      UI_Ballsy_4: 1871473854262974402
+      UI_Ballsy_40: 4190290825343957275
+      UI_Ballsy_41: -8599726332935074982
+      UI_Ballsy_42: 4408285520606419995
+      UI_Ballsy_43: 4033080052922734112
+      UI_Ballsy_44: -8014222450801347945
+      UI_Ballsy_45: -2976764300109475062
+      UI_Ballsy_46: -6914422684626926724
+      UI_Ballsy_47: 3914565508843668669
+      UI_Ballsy_48: 4252402839357656162
+      UI_Ballsy_49: 7761917139330458626
+      UI_Ballsy_5: 5414695981963845926
+      UI_Ballsy_50: -9161613953668118129
+      UI_Ballsy_51: 5112007475065342867
+      UI_Ballsy_52: 6029318920484377762
+      UI_Ballsy_53: -182210965418532881
+      UI_Ballsy_54: -966260062121439390
+      UI_Ballsy_55: -4996706134274473938
+      UI_Ballsy_56: 6491410812123468904
+      UI_Ballsy_57: 1338829521966448821
+      UI_Ballsy_58: -5297423787006011982
+      UI_Ballsy_59: -8335486907061609500
+      UI_Ballsy_6: 4641171923649546783
+      UI_Ballsy_60: -1181131984287563747
+      UI_Ballsy_61: 4696994211839841817
+      UI_Ballsy_62: 7977913092962634032
+      UI_Ballsy_63: 586764554372717694
+      UI_Ballsy_64: 2729469824607484094
+      UI_Ballsy_65: -6707162380912468440
+      UI_Ballsy_66: -4338022399872223176
+      UI_Ballsy_67: 5932118240200252421
+      UI_Ballsy_68: -2168482661852095862
+      UI_Ballsy_69: -4068245953494417445
+      UI_Ballsy_7: -475494755203566690
+      UI_Ballsy_70: -5332003821724544215
+      UI_Ballsy_71: 4975336878019754447
+      UI_Ballsy_72: -4185996839941108357
+      UI_Ballsy_73: 5990377883723640190
+      UI_Ballsy_74: -2892939809149711648
+      UI_Ballsy_75: -5230947971217890254
+      UI_Ballsy_76: 149705473875973819
+      UI_Ballsy_77: 7570555342956792936
+      UI_Ballsy_78: 6288042015585685691
+      UI_Ballsy_79: 5829553223827257361
+      UI_Ballsy_8: 1541155860099960371
+      UI_Ballsy_80: 7471140967412285204
+      UI_Ballsy_81: -4090909740731374640
+      UI_Ballsy_82: -4633745422241807136
+      UI_Ballsy_83: -2330515790988487331
+      UI_Ballsy_84: -6761512654658976537
+      UI_Ballsy_85: -1986835834147390645
+      UI_Ballsy_86: 5851378188394901106
+      UI_Ballsy_87: 9072831069845045440
+      UI_Ballsy_88: -3308709366791751525
+      UI_Ballsy_89: -5155293214667965660
+      UI_Ballsy_9: 4851096534166059152
+      UI_Ballsy_90: 6254931599060046949
+      UI_Ballsy_91: 4234809785225144798
+      UI_Ballsy_92: 1705324703098199958
+      UI_Ballsy_93: -6968742879937054950
+      UI_Ballsy_94: 3580861642610018906
+      UI_Ballsy_95: 3316213919037607505
+      UI_Ballsy_96: -5613791296370504880
+      UI_Ballsy_97: 975634581006511829
+      UI_Ballsy_98: 4852952720176105313
+      UI_Ballsy_99: -1597245876014822474
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

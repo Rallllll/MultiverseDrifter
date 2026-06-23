@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: fabfea8b60f094b4c91ec8cd8383718f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6357811252650381233
+    second: Slimeboss_0
+  - first:
+      213: 3845672073578718791
+    second: Slimeboss_1
+  - first:
+      213: -7291751087490066160
+    second: Slimeboss_2
+  - first:
+      213: -869698919239816512
+    second: Slimeboss_3
+  - first:
+      213: 3400735353440441224
+    second: Slimeboss_4
+  - first:
+      213: -2040492035588389103
+    second: Slimeboss_5
+  - first:
+      213: 3860315574298143769
+    second: Slimeboss_6
+  - first:
+      213: -1426509714577154609
+    second: Slimeboss_7
+  - first:
+      213: 272266935002957531
+    second: Slimeboss_8
+  - first:
+      213: 3230210674717209294
+    second: Slimeboss_9
+  - first:
+      213: -5785969207941565074
+    second: Slimeboss_10
+  - first:
+      213: -3027578636756803421
+    second: Slimeboss_11
+  - first:
+      213: -9192412689051726910
+    second: Slimeboss_12
+  - first:
+      213: -8464125865688180724
+    second: Slimeboss_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 175
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slimeboss_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 432
+        width: 39
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf053f26ab7b3850800000000000000
+      internalID: 6357811252650381233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 305
+        width: 109
+        height: 106
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746ac4c20629e5530800000000000000
+      internalID: 3845672073578718791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 306
+        width: 109
+        height: 106
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019169fe40f7eca90800000000000000
+      internalID: -7291751087490066160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_3
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 305
+        width: 110
+        height: 106
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca6b29d0753ee3f0800000000000000
+      internalID: -869698919239816512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_4
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 305
+        width: 110
+        height: 106
+      alignment: 9
+      pivot: {x: 0.52, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8831eec39c6d13f20800000000000000
+      internalID: 3400735353440441224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_5
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 305
+        width: 109
+        height: 106
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1178dbbfd47bea3e0800000000000000
+      internalID: -2040492035588389103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_6
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 220
+        width: 42
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ce2fedf88929530800000000000000
+      internalID: 3860315574298143769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_7
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 64
+        width: 97
+        height: 167
+      alignment: 9
+      pivot: {x: 0.50000066, y: 0.19496082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd1cf9f8f4043ce0800000000000000
+      internalID: -1426509714577154609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_8
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 59
+        width: 108
+        height: 90
+      alignment: 9
+      pivot: {x: 0.49415877, y: 0.37382898}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd68fe8b55947c300800000000000000
+      internalID: 272266935002957531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_9
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 60
+        width: 99
+        height: 130
+      alignment: 9
+      pivot: {x: 0.49362844, y: 0.2592851}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2b1388e7304dc20800000000000000
+      internalID: 3230210674717209294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_10
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 61
+        width: 98
+        height: 148
+      alignment: 9
+      pivot: {x: 0.50643766, y: 0.227542}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e657b4729ab14bfa0800000000000000
+      internalID: -5785969207941565074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_11
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 60
+        width: 97
+        height: 127
+      alignment: 9
+      pivot: {x: 0.50000125, y: 0.24119009}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0ac8a4541ebf5d0800000000000000
+      internalID: -3027578636756803421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_12
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 59
+        width: 121
+        height: 88
+      alignment: 9
+      pivot: {x: 0.51042795, y: 0.33511698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb4740ec5dfd6080800000000000000
+      internalID: -9192412689051726910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slimeboss_13
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 59
+        width: 118
+        height: 83
+      alignment: 9
+      pivot: {x: 0.500001, y: 0.27958062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08d579be52698a80800000000000000
+      internalID: -8464125865688180724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 16a62a14a39dc4d438d974c6876056e7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slimeboss_0: 6357811252650381233
+      Slimeboss_1: 3845672073578718791
+      Slimeboss_10: -5785969207941565074
+      Slimeboss_11: -3027578636756803421
+      Slimeboss_12: -9192412689051726910
+      Slimeboss_13: -8464125865688180724
+      Slimeboss_2: -7291751087490066160
+      Slimeboss_3: -869698919239816512
+      Slimeboss_4: 3400735353440441224
+      Slimeboss_5: -2040492035588389103
+      Slimeboss_6: 3860315574298143769
+      Slimeboss_7: -1426509714577154609
+      Slimeboss_8: 272266935002957531
+      Slimeboss_9: 3230210674717209294
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1047 @@
+fileFormatVersion: 2
+guid: 3edba94b0d3641e41b69f4e704398907
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7336796054325903960
+    second: +ieVoI-Sheet_0
+  - first:
+      213: 7044837926129682668
+    second: +ieVoI-Sheet_1
+  - first:
+      213: -1746325667382014701
+    second: +ieVoI-Sheet_2
+  - first:
+      213: 7608018872331711889
+    second: +ieVoI-Sheet_3
+  - first:
+      213: -8346177245736105926
+    second: +ieVoI-Sheet_4
+  - first:
+      213: 2303337484746022344
+    second: +ieVoI-Sheet_5
+  - first:
+      213: -7715425546431563016
+    second: +ieVoI-Sheet_6
+  - first:
+      213: 2260712533513682443
+    second: +ieVoI-Sheet_7
+  - first:
+      213: -830260614151114634
+    second: +ieVoI-Sheet_8
+  - first:
+      213: 8821903416781266287
+    second: +ieVoI-Sheet_9
+  - first:
+      213: -2995428443636878529
+    second: +ieVoI-Sheet_10
+  - first:
+      213: 4752196688756176612
+    second: +ieVoI-Sheet_11
+  - first:
+      213: 954100068376984257
+    second: +ieVoI-Sheet_12
+  - first:
+      213: -2057262603969041417
+    second: +ieVoI-Sheet_13
+  - first:
+      213: -4292545211551925118
+    second: +ieVoI-Sheet_14
+  - first:
+      213: -4994212460233368360
+    second: +ieVoI-Sheet_15
+  - first:
+      213: 2588203870065470692
+    second: +ieVoI-Sheet_16
+  - first:
+      213: -4335848345750376157
+    second: +ieVoI-Sheet_17
+  - first:
+      213: 6802412045354893427
+    second: +ieVoI-Sheet_18
+  - first:
+      213: 1395367902851608340
+    second: +ieVoI-Sheet_19
+  - first:
+      213: 1889541872143731764
+    second: +ieVoI-Sheet_20
+  - first:
+      213: 8800443805488151654
+    second: +ieVoI-Sheet_21
+  - first:
+      213: 2715153954682708932
+    second: +ieVoI-Sheet_22
+  - first:
+      213: 8702168477557074744
+    second: +ieVoI-Sheet_23
+  - first:
+      213: 3626271329291265823
+    second: +ieVoI-Sheet_24
+  - first:
+      213: 6964792966548605083
+    second: +ieVoI-Sheet_25
+  - first:
+      213: 4170995310869346767
+    second: +ieVoI-Sheet_26
+  - first:
+      213: 7753591765689078709
+    second: +ieVoI-Sheet_27
+  - first:
+      213: 7750653581196154961
+    second: +ieVoI-Sheet_28
+  - first:
+      213: -5416546659526469187
+    second: +ieVoI-Sheet_29
+  - first:
+      213: -2097238144618791330
+    second: +ieVoI-Sheet_30
+  - first:
+      213: -9042032222379695622
+    second: +ieVoI-Sheet_31
+  - first:
+      213: -3938801564764373686
+    second: +ieVoI-Sheet_32
+  - first:
+      213: 8614730000245373820
+    second: +ieVoI-Sheet_33
+  - first:
+      213: -7160539912511682277
+    second: +ieVoI-Sheet_34
+  - first:
+      213: 6906664669420326529
+    second: +ieVoI-Sheet_35
+  - first:
+      213: 9135776923858314479
+    second: +ieVoI-Sheet_36
+  - first:
+      213: 7477401261884324501
+    second: +ieVoI-Sheet_37
+  - first:
+      213: 7387819065578093314
+    second: +ieVoI-Sheet_38
+  - first:
+      213: 3402982157125519857
+    second: +ieVoI-Sheet_39
+  - first:
+      213: 82550564368745760
+    second: +ieVoI-Sheet_40
+  - first:
+      213: -6512422581673148182
+    second: +ieVoI-Sheet_41
+  - first:
+      213: 185106712714946271
+    second: +ieVoI-Sheet_42
+  - first:
+      213: -2714676869584100385
+    second: +ieVoI-Sheet_43
+  - first:
+      213: 5069555777554045806
+    second: +ieVoI-Sheet_44
+  - first:
+      213: 3227007039121785480
+    second: +ieVoI-Sheet_45
+  - first:
+      213: -1797456440234350800
+    second: +ieVoI-Sheet_46
+  - first:
+      213: 7702144161078479772
+    second: +ieVoI-Sheet_47
+  - first:
+      213: -997421171293542775
+    second: +ieVoI-Sheet_48
+  - first:
+      213: -6280190487068519890
+    second: +ieVoI-Sheet_49
+  - first:
+      213: 490850711726268620
+    second: +ieVoI-Sheet_50
+  - first:
+      213: 6332484107740152140
+    second: +ieVoI-Sheet_51
+  - first:
+      213: -5983033814054889786
+    second: +ieVoI-Sheet_52
+  - first:
+      213: 4304022810916389068
+    second: +ieVoI-Sheet_53
+  - first:
+      213: 9113321279036464564
+    second: +ieVoI-Sheet_54
+  - first:
+      213: 7077311187079310512
+    second: +ieVoI-Sheet_55
+  - first:
+      213: -1274040971030498232
+    second: +ieVoI-Sheet_56
+  - first:
+      213: -8711581409411664732
+    second: +ieVoI-Sheet_57
+  - first:
+      213: 3545536776185092087
+    second: +ieVoI-Sheet_58
+  - first:
+      213: -8422102665032673453
+    second: +ieVoI-Sheet_59
+  - first:
+      213: 1249760627512290500
+    second: +ieVoI-Sheet_60
+  - first:
+      213: -8293521032895154730
+    second: +ieVoI-Sheet_61
+  - first:
+      213: 8582297374068165171
+    second: +ieVoI-Sheet_62
+  - first:
+      213: 2505098671057354989
+    second: +ieVoI-Sheet_63
+  - first:
+      213: -2881566453570292280
+    second: +ieVoI-Sheet_64
+  - first:
+      213: -7869099685300738887
+    second: +ieVoI-Sheet_65
+  - first:
+      213: -9051345645398626961
+    second: +ieVoI-Sheet_66
+  - first:
+      213: -8461813309846745671
+    second: +ieVoI-Sheet_67
+  - first:
+      213: 4236306716323048311
+    second: +ieVoI-Sheet_68
+  - first:
+      213: 3758442743258776720
+    second: +ieVoI-Sheet_69
+  - first:
+      213: 4720697530151828498
+    second: +ieVoI-Sheet_70
+  - first:
+      213: 5532414300527770451
+    second: +ieVoI-Sheet_71
+  - first:
+      213: -2967153562391856350
+    second: +ieVoI-Sheet_72
+  - first:
+      213: 4537912972044130518
+    second: +ieVoI-Sheet_73
+  - first:
+      213: 4891813721648234038
+    second: +ieVoI-Sheet_74
+  - first:
+      213: 4277445588595018656
+    second: +ieVoI-Sheet_75
+  - first:
+      213: -8454587657597494983
+    second: +ieVoI-Sheet_76
+  - first:
+      213: -2769977730282910981
+    second: +ieVoI-Sheet_77
+  - first:
+      213: 4458835116938541851
+    second: +ieVoI-Sheet_78
+  - first:
+      213: -3846896575326295102
+    second: +ieVoI-Sheet_79
+  - first:
+      213: -6414534976245129862
+    second: +ieVoI-Sheet_80
+  - first:
+      213: 5899827506760618080
+    second: +ieVoI-Sheet_81
+  - first:
+      213: 4050742744419948565
+    second: +ieVoI-Sheet_82
+  - first:
+      213: 1922724349199458945
+    second: +ieVoI-Sheet_83
+  - first:
+      213: 8399790470240521923
+    second: +ieVoI-Sheet_84
+  - first:
+      213: 3437170005604638323
+    second: +ieVoI-Sheet_85
+  - first:
+      213: 7959041823568555508
+    second: +ieVoI-Sheet_86
+  - first:
+      213: -467127621935663453
+    second: +ieVoI-Sheet_87
+  - first:
+      213: -6220779766901679818
+    second: +ieVoI-Sheet_88
+  - first:
+      213: 425700948125214767
+    second: +ieVoI-Sheet_89
+  - first:
+      213: -694029371650950210
+    second: +ieVoI-Sheet_90
+  - first:
+      213: 5025152582608793013
+    second: +ieVoI-Sheet_91
+  - first:
+      213: -6289120969432988731
+    second: +ieVoI-Sheet_92
+  - first:
+      213: -7494416232210719514
+    second: +ieVoI-Sheet_93
+  - first:
+      213: 1906232460622386062
+    second: +ieVoI-Sheet_94
+  - first:
+      213: -4820266621597960658
+    second: +ieVoI-Sheet_95
+  - first:
+      213: 6388982469583313454
+    second: +ieVoI-Sheet_96
+  - first:
+      213: 6309384857846930075
+    second: +ieVoI-Sheet_97
+  - first:
+      213: 6942126277867540343
+    second: +ieVoI-Sheet_98
+  - first:
+      213: -8285748281467999532
+    second: +ieVoI-Sheet_99
+  - first:
+      213: -5973198602491026581
+    second: +ieVoI-Sheet_100
+  - first:
+      213: 3916197888418155405
+    second: +ieVoI-Sheet_101
+  - first:
+      213: -7876631592011746020
+    second: +ieVoI-Sheet_102
+  - first:
+      213: 8270100065338035430
+    second: +ieVoI-Sheet_103
+  - first:
+      213: -2265392834067039222
+    second: +ieVoI-Sheet_104
+  - first:
+      213: 1659884765811536182
+    second: +ieVoI-Sheet_105
+  - first:
+      213: 2874511751961314916
+    second: +ieVoI-Sheet_106
+  - first:
+      213: -5651532589882639897
+    second: +ieVoI-Sheet_107
+  - first:
+      213: -6315982940615728118
+    second: +ieVoI-Sheet_108
+  - first:
+      213: 1880941949013771320
+    second: +ieVoI-Sheet_109
+  - first:
+      213: 3840807501462312652
+    second: +ieVoI-Sheet_110
+  - first:
+      213: -1204551415804040296
+    second: +ieVoI-Sheet_111
+  - first:
+      213: -1490300408116244205
+    second: +ieVoI-Sheet_112
+  - first:
+      213: -7358345131189437202
+    second: +ieVoI-Sheet_113
+  - first:
+      213: 8345669798261412739
+    second: +ieVoI-Sheet_114
+  - first:
+      213: -2055304008947651584
+    second: +ieVoI-Sheet_115
+  - first:
+      213: 4100101149193633560
+    second: +ieVoI-Sheet_116
+  - first:
+      213: -5829873871614859156
+    second: +ieVoI-Sheet_117
+  - first:
+      213: 1119803178179590949
+    second: +ieVoI-Sheet_118
+  - first:
+      213: -8642611415082573786
+    second: +ieVoI-Sheet_119
+  - first:
+      213: -55593676425646877
+    second: +ieVoI-Sheet_120
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2160
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852459fa32981d560800000000000000
+      internalID: 7336796054325903960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2160
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8c827c4ca44c160800000000000000
+      internalID: 7044837926129682668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2160
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d4c85de0ec3c7e0800000000000000
+      internalID: -1746325667382014701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 2160
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195bcc9fadc159960800000000000000
+      internalID: 7608018872331711889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2160
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a388373d30c6c2c80800000000000000
+      internalID: -8346177245736105926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 4800
+        y: 2160
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdd0202d3917ff10800000000000000
+      internalID: 2303337484746022344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 2160
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8faf8f5f75d4de490800000000000000
+      internalID: -7715425546431563016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 6720
+        y: 2160
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e3b5b421aaf5f10800000000000000
+      internalID: 2260712533513682443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 7680
+        y: 2160
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670768ece525a74f0800000000000000
+      internalID: -830260614151114634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 8640
+        y: 2160
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d5d08ca62bd6a70800000000000000
+      internalID: 8821903416781266287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1080
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f333ce273b91e66d0800000000000000
+      internalID: -2995428443636878529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1080
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e67910d5b133f140800000000000000
+      internalID: 4752196688756176612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1080
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca39c705f4ad3d00800000000000000
+      internalID: 954100068376984257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1080
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbeab0cf822373e0800000000000000
+      internalID: -2057262603969041417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1080
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cb42b7fd0dd64c0800000000000000
+      internalID: -4292545211551925118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 4800
+        y: 1080
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcd5f65a3ef0bab0800000000000000
+      internalID: -4994212460233368360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 6720
+        y: 1080
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec2b89f4b52be320800000000000000
+      internalID: 2588203870065470692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 8640
+        y: 1080
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321759fd6e8f3d3c0800000000000000
+      internalID: -4335848345750376157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370873be6b5076e50800000000000000
+      internalID: 6802412045354893427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fa374f6b75d5310800000000000000
+      internalID: 1395367902851608340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c8a5d4250093a10800000000000000
+      internalID: 1889541872143731764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 0
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c78eba305712a70800000000000000
+      internalID: 8800443805488151654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c32c53e22a2ea520800000000000000
+      internalID: 2715153954682708932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: +ieVoI-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 4800
+        y: 0
+        width: 960
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b2460df1054c870800000000000000
+      internalID: 8702168477557074744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f931dde3cfdd50449a0c2137117e5626
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":10.0,"y":3.0},"gridSpriteSize":{"x":960.0,"y":1080.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      +ieVoI-Sheet_0: 7336796054325903960
+      +ieVoI-Sheet_1: 7044837926129682668
+      +ieVoI-Sheet_10: -2995428443636878529
+      +ieVoI-Sheet_11: 4752196688756176612
+      +ieVoI-Sheet_12: 954100068376984257
+      +ieVoI-Sheet_13: -2057262603969041417
+      +ieVoI-Sheet_14: -4292545211551925118
+      +ieVoI-Sheet_15: -4994212460233368360
+      +ieVoI-Sheet_16: 2588203870065470692
+      +ieVoI-Sheet_17: -4335848345750376157
+      +ieVoI-Sheet_18: 6802412045354893427
+      +ieVoI-Sheet_19: 1395367902851608340
+      +ieVoI-Sheet_2: -1746325667382014701
+      +ieVoI-Sheet_20: 1889541872143731764
+      +ieVoI-Sheet_21: 8800443805488151654
+      +ieVoI-Sheet_22: 2715153954682708932
+      +ieVoI-Sheet_23: 8702168477557074744
+      +ieVoI-Sheet_3: 7608018872331711889
+      +ieVoI-Sheet_4: -8346177245736105926
+      +ieVoI-Sheet_5: 2303337484746022344
+      +ieVoI-Sheet_6: -7715425546431563016
+      +ieVoI-Sheet_7: 2260712533513682443
+      +ieVoI-Sheet_8: -830260614151114634
+      +ieVoI-Sheet_9: 8821903416781266287
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

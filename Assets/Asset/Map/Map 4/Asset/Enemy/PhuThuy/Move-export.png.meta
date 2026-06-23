@@ -1,0 +1,328 @@
+fileFormatVersion: 2
+guid: 1d0538d431190a7478b3f1891ce2675e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7916855586588884119
+    second: Move-export_0
+  - first:
+      213: 5011109490470214459
+    second: Move-export_1
+  - first:
+      213: -423936200881919823
+    second: Move-export_2
+  - first:
+      213: 1641791159913626665
+    second: Move-export_3
+  - first:
+      213: 4722566193337892160
+    second: Move-export_4
+  - first:
+      213: -8845813660094318770
+    second: Move-export_5
+  - first:
+      213: 6539114596026754842
+    second: Move-export_6
+  - first:
+      213: 511992812437903910
+    second: Move-export_7
+  - first:
+      213: 5036208422912916697
+    second: Move-export_8
+  - first:
+      213: 5238906143060026473
+    second: Move-export_9
+  - first:
+      213: 9185370033952879492
+    second: Move-export_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Move-export_0
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 48
+        width: 41
+        height: 71
+      alignment: 9
+      pivot: {x: 0.44091424, y: 0.5151651}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9638d4f0acda12290800000000000000
+      internalID: -7916855586588884119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Move-export_1
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 48
+        width: 43
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bd01618890b8540800000000000000
+      internalID: 5011109490470214459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Move-export_3
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 48
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c37028c50d8c610800000000000000
+      internalID: 1641791159913626665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Move-export_5
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 48
+        width: 47
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47b7c0e75b5d3580800000000000000
+      internalID: -8845813660094318770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Move-export_7
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 48
+        width: 40
+        height: 71
+      alignment: 9
+      pivot: {x: 0.432959, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a1ae010c6fa1700800000000000000
+      internalID: 511992812437903910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Move-export_9
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 49
+        width: 49
+        height: 73
+      alignment: 9
+      pivot: {x: 0.50975066, y: 0.49999988}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96464b4516554b840800000000000000
+      internalID: 5238906143060026473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Move-export_10
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 48
+        width: 47
+        height: 72
+      alignment: 9
+      pivot: {x: 0.46576837, y: 0.5148982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4837744316df87f70800000000000000
+      internalID: 9185370033952879492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 89a68930e172f484386b6168ff0db836
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Move-export_0: -7916855586588884119
+      Move-export_1: 5011109490470214459
+      Move-export_10: 9185370033952879492
+      Move-export_2: -423936200881919823
+      Move-export_3: 1641791159913626665
+      Move-export_4: 4722566193337892160
+      Move-export_5: -8845813660094318770
+      Move-export_6: 6539114596026754842
+      Move-export_7: 511992812437903910
+      Move-export_8: 5036208422912916697
+      Move-export_9: 5238906143060026473
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

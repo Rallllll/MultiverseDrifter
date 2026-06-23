@@ -1,0 +1,3302 @@
+fileFormatVersion: 2
+guid: 1cf6f688e0fcc254ab5e7a66134fe801
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4305617179955782359
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_0
+  - first:
+      213: -6503143021256131469
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_1
+  - first:
+      213: -1387641510942902093
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_2
+  - first:
+      213: 7694275363178585234
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_3
+  - first:
+      213: -5186808792129523007
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_4
+  - first:
+      213: 7837014748487227476
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_5
+  - first:
+      213: 5388053575934410363
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_6
+  - first:
+      213: 4282130337516901352
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_7
+  - first:
+      213: 2309662007025636926
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_8
+  - first:
+      213: 1629952884546337436
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_9
+  - first:
+      213: -331333295078623527
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_10
+  - first:
+      213: -7412320734409219223
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_11
+  - first:
+      213: -505258630852611901
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_12
+  - first:
+      213: 273764348968698469
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_13
+  - first:
+      213: -6640204154886694337
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_14
+  - first:
+      213: -8146095653551003402
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_15
+  - first:
+      213: -2376873462505066587
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_16
+  - first:
+      213: 6894376149352293920
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_17
+  - first:
+      213: 22407881318991730
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_18
+  - first:
+      213: 2760349145940708306
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_19
+  - first:
+      213: 2281121625001185264
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_20
+  - first:
+      213: 151440706053397989
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_21
+  - first:
+      213: 1724243611749923017
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_22
+  - first:
+      213: -3043265928545772262
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_23
+  - first:
+      213: -6305381926962581863
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_24
+  - first:
+      213: 7079684143899024322
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_25
+  - first:
+      213: -3640944639482771767
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_26
+  - first:
+      213: -2206586904742824758
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_27
+  - first:
+      213: 245096233182729536
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_28
+  - first:
+      213: 5992071988918091811
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_29
+  - first:
+      213: 3971816466440158059
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_30
+  - first:
+      213: 1253954695488509583
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_31
+  - first:
+      213: 5479375614276040765
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_32
+  - first:
+      213: -806566397857886336
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_33
+  - first:
+      213: -1993642933032893440
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_34
+  - first:
+      213: -2318527766535055959
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_35
+  - first:
+      213: -8579684854848825974
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_36
+  - first:
+      213: -6796207738379915994
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_37
+  - first:
+      213: 1855927584555065672
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_38
+  - first:
+      213: -5698790524573310085
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_39
+  - first:
+      213: 7103323117003651169
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_40
+  - first:
+      213: -6154791338751322880
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_41
+  - first:
+      213: -7277904370018746746
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_42
+  - first:
+      213: -7119902943201683317
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_43
+  - first:
+      213: -5986395758588537849
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_44
+  - first:
+      213: 4927788806021628910
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_45
+  - first:
+      213: 1306068294998728545
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_46
+  - first:
+      213: 5810422289094798285
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_47
+  - first:
+      213: -969785370435623711
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_48
+  - first:
+      213: -4959928117056578895
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_49
+  - first:
+      213: -2526377094825270458
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_50
+  - first:
+      213: -5914525292500984309
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_51
+  - first:
+      213: -8506817933013847184
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_52
+  - first:
+      213: 6151870704453348998
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_53
+  - first:
+      213: -4534270366397301052
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_54
+  - first:
+      213: -3863609801714583623
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_55
+  - first:
+      213: -4619991565839409469
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_56
+  - first:
+      213: -7074949794653075652
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_57
+  - first:
+      213: 3434105218268600091
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_58
+  - first:
+      213: 7374776615780334968
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_59
+  - first:
+      213: 2494878991266326458
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_60
+  - first:
+      213: -3456654976890100444
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_61
+  - first:
+      213: 9040563036142114273
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_62
+  - first:
+      213: 8363500232490526072
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_63
+  - first:
+      213: 5137747205725733974
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_64
+  - first:
+      213: 5195606277575696483
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_65
+  - first:
+      213: 2924023946659390982
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_66
+  - first:
+      213: -3725901720560936392
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_67
+  - first:
+      213: 1742693325807680306
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_68
+  - first:
+      213: 7260905118683771257
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_69
+  - first:
+      213: 1032253768177063075
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_70
+  - first:
+      213: 2736486816502969672
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_71
+  - first:
+      213: 1167901491343133526
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_72
+  - first:
+      213: 3840860775067270677
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_73
+  - first:
+      213: 5178952533131121012
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_74
+  - first:
+      213: 7575156370450648106
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_75
+  - first:
+      213: 8526291584891665623
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_76
+  - first:
+      213: -8653407277956665315
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_77
+  - first:
+      213: 6542196239509807741
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_78
+  - first:
+      213: 8346877998345941964
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_79
+  - first:
+      213: 1207697707921610228
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_80
+  - first:
+      213: -1302599974440072679
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_81
+  - first:
+      213: -7058630423231907966
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_82
+  - first:
+      213: 3837257359244650614
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_83
+  - first:
+      213: 4566719926218762674
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_84
+  - first:
+      213: 4467477926834340990
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_85
+  - first:
+      213: 1155238377354774421
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_86
+  - first:
+      213: 4429281265014737694
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_87
+  - first:
+      213: 98583221102149976
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_88
+  - first:
+      213: 5017387914428153310
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_89
+  - first:
+      213: -2548625822074250318
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_90
+  - first:
+      213: 2430989884385170028
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_91
+  - first:
+      213: -8889103938622501727
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_92
+  - first:
+      213: 1218221976948128798
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_93
+  - first:
+      213: 5586577793414736558
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_94
+  - first:
+      213: -2875131447707206602
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_95
+  - first:
+      213: -2846592092341058425
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_96
+  - first:
+      213: -1827186616517519282
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_97
+  - first:
+      213: 7768900526694436986
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_98
+  - first:
+      213: -3821439952771814733
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_99
+  - first:
+      213: -9143169980312662375
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_100
+  - first:
+      213: 7203024773620685429
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_101
+  - first:
+      213: -8287316199976415105
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_102
+  - first:
+      213: 5554172534272027595
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_103
+  - first:
+      213: -298667971889938079
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_104
+  - first:
+      213: 7910990039002956619
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_105
+  - first:
+      213: -463171823498006209
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_106
+  - first:
+      213: -6220145915672050043
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_107
+  - first:
+      213: -9135171130394321774
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_108
+  - first:
+      213: 6140539824664104176
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_109
+  - first:
+      213: -5552256288891598232
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_110
+  - first:
+      213: -464896148288078804
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_111
+  - first:
+      213: 282282747508627546
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_112
+  - first:
+      213: -6100904775275650911
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_113
+  - first:
+      213: -7964324607658954747
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_114
+  - first:
+      213: 4668328779988127957
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_115
+  - first:
+      213: -1196279136047492385
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_116
+  - first:
+      213: 2552305235869787577
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_117
+  - first:
+      213: 3691250329399695801
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_118
+  - first:
+      213: -5863802869651902340
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_119
+  - first:
+      213: -2551619479568176978
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_120
+  - first:
+      213: 701439316679784307
+    second: Generated Image June 07, 2026 - 8_59AM-Photoroom_121
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 851
+        width: 381
+        height: 759
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d265165300a0cb30800000000000000
+      internalID: 4305617179955782359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1258
+        width: 162
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cb77690e130c5a0800000000000000
+      internalID: -6503143021256131469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1555
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b879a8d56b1ebce0800000000000000
+      internalID: -1387641510942902093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1424
+        width: 146
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c9c424dae87ca60800000000000000
+      internalID: 7694275363178585234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1412
+        width: 172
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c23f3b62e0c408b0800000000000000
+      internalID: -5186808792129523007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 1481
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4581417346ba2cc60800000000000000
+      internalID: 7837014748487227476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 1417
+        width: 359
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ef7502e2636ca40800000000000000
+      internalID: 5388053575934410363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 1503
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e35e91bade2d6b30800000000000000
+      internalID: 4282130337516901352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1411
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e369af7bb519d0020800000000000000
+      internalID: 2309662007025636926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1414
+        width: 57
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9af10c3381ce9610800000000000000
+      internalID: 1629952884546337436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1265
+        width: 98
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d63494af1ed66bf0800000000000000
+      internalID: -331333295078623527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1335
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963a6407095222990800000000000000
+      internalID: -7412320734409219223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 1327
+        width: 69
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c07454c3f5fcf8f0800000000000000
+      internalID: -505258630852611901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 1341
+        width: 75
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5620274993b9cc300800000000000000
+      internalID: 273764348968698469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1371
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ad7ef908149d3a0800000000000000
+      internalID: -6640204154886694337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 1301
+        width: 92
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f82db7b92143fe80800000000000000
+      internalID: -8146095653551003402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_16
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 1350
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af2557dd26a30fd0800000000000000
+      internalID: -2376873462505066587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1254
+        width: 155
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026a112749ebdaf50800000000000000
+      internalID: 6894376149352293920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_18
+      rect:
+        serializedVersion: 2
+        x: 2212
+        y: 1254
+        width: 147
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277003e69db9f4000800000000000000
+      internalID: 22407881318991730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1251
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db49db5ceabe4620800000000000000
+      internalID: 2760349145940708306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_20
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1247
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff48a3380c28af10800000000000000
+      internalID: 2281121625001185264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_21
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 1262
+        width: 66
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edd8d015860a1200800000000000000
+      internalID: 151440706053397989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_22
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 1254
+        width: 59
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c83790fd6ebde710800000000000000
+      internalID: 1724243611749923017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_23
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 1259
+        width: 57
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ddafb03c524c5d0800000000000000
+      internalID: -3043265928545772262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_24
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 853
+        width: 334
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e2a367b88ce78a0800000000000000
+      internalID: -6305381926962581863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_25
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 1007
+        width: 166
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb11171837104260800000000000000
+      internalID: 7079684143899024322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_26
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1002
+        width: 164
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c644c41424c87dc0800000000000000
+      internalID: -3640944639482771767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_27
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1109
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac476c0b6e0a061e0800000000000000
+      internalID: -2206586904742824758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_28
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 1079
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04594aab9b1c66300800000000000000
+      internalID: 245096233182729536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_29
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 1107
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32008000abd182350800000000000000
+      internalID: 5992071988918091811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_30
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 972
+        width: 118
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b763b580abe1730800000000000000
+      internalID: 3971816466440158059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_31
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 866
+        width: 312
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86960dd621f66110800000000000000
+      internalID: 1253954695488509583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_32
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 999
+        width: 156
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d387cd71717aa0c40800000000000000
+      internalID: 5479375614276040765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_33
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 1012
+        width: 154
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f0aef62208ec4f0800000000000000
+      internalID: -806566397857886336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_34
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 1044
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0044b9fa0582554e0800000000000000
+      internalID: -1993642933032893440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_35
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 1033
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a55cc9c74fe2dfd0800000000000000
+      internalID: -2318527766535055959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_36
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 1025
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85dfe5e416dee880800000000000000
+      internalID: -8579684854848825974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_37
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 1021
+        width: 74
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62daa1ed1150fa1a0800000000000000
+      internalID: -6796207738379915994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_38
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 922
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841e0461e4491c910800000000000000
+      internalID: 1855927584555065672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_39
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 946
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73227d1634d9e0b0800000000000000
+      internalID: -5698790524573310085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_40
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 836
+        width: 163
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168b2d96db2149260800000000000000
+      internalID: 7103323117003651169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_41
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 935
+        width: 200
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005931b03e9c59aa0800000000000000
+      internalID: -6154791338751322880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_42
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 921
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ef4c31980bffa90800000000000000
+      internalID: -7277904370018746746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_43
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 920
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88943bfef5013d90800000000000000
+      internalID: -7119902943201683317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_44
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 852
+        width: 148
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704dc6c56cc0ceca0800000000000000
+      internalID: -5986395758588537849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_45
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 866
+        width: 141
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3c01f7fc5036440800000000000000
+      internalID: 4927788806021628910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_46
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 851
+        width: 147
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f9cc7c136102210800000000000000
+      internalID: 1306068294998728545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_47
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 843
+        width: 92
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbe1887944c2a050800000000000000
+      internalID: 5810422289094798285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_48
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 907
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e460def751aa82f0800000000000000
+      internalID: -969785370435623711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_49
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 861
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bade5708abca2bb0800000000000000
+      internalID: -4959928117056578895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_50
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 856
+        width: 223
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643a146ea6180fcd0800000000000000
+      internalID: -2526377094825270458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_51
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 870
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e5a6d35926beda0800000000000000
+      internalID: -5914525292500984309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_52
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 611
+        width: 63
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07379c53926b1f980800000000000000
+      internalID: -8506817933013847184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_53
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 680
+        width: 72
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ee21bcfc5df5550800000000000000
+      internalID: 6151870704453348998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_54
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 678
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cefe4710290311c0800000000000000
+      internalID: -4534270366397301052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_55
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 611
+        width: 137
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7b51a0b53b16ac0800000000000000
+      internalID: -3863609801714583623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_56
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 507
+        width: 280
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce57dc062e72efb0800000000000000
+      internalID: -4619991565839409469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_57
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 477
+        width: 314
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c370bfd75aab0dd90800000000000000
+      internalID: -7074949794653075652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_58
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 634
+        width: 135
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b171738508468af20800000000000000
+      internalID: 3434105218268600091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_59
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 687
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87db1714248785660800000000000000
+      internalID: 7374776615780334968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_60
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 522
+        width: 258
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7a30069379f9220800000000000000
+      internalID: 2494878991266326458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_61
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 599
+        width: 193
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4252167dc9e7700d0800000000000000
+      internalID: -3456654976890100444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_62
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 574
+        width: 70
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e517c2be28867d70800000000000000
+      internalID: 9040563036142114273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_63
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 643
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875ae74562f111470800000000000000
+      internalID: 8363500232490526072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_64
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 653
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654c907dcd1fc4740800000000000000
+      internalID: 5137747205725733974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_65
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 619
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36060b7c1608a1840800000000000000
+      internalID: 5195606277575696483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_66
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 532
+        width: 151
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6066e5f8948349820800000000000000
+      internalID: 2924023946659390982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_67
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 460
+        width: 137
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ad2f53020fa4cc0800000000000000
+      internalID: -3725901720560936392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_68
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 456
+        width: 125
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bf53db85a4f2810800000000000000
+      internalID: 1742693325807680306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_69
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 504
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97136fa4cbae3c460800000000000000
+      internalID: 7260905118683771257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_70
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 473
+        width: 85
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a49042455d435e00800000000000000
+      internalID: 1032253768177063075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_71
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 476
+        width: 133
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845f236d244f9f520800000000000000
+      internalID: 2736486816502969672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_72
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 483
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b0824f738353010800000000000000
+      internalID: 1167901491343133526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_73
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 474
+        width: 73
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ebd91768a7d4530800000000000000
+      internalID: 3840860775067270677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_74
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 494
+        width: 86
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471d3edb3e55fd740800000000000000
+      internalID: 5178952533131121012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_75
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 460
+        width: 210
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c8fb2859c502960800000000000000
+      internalID: 7575156370450648106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_76
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 459
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcbed0b509735670800000000000000
+      internalID: 8526291584891665623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_77
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 278
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10fc9cadebe8e780800000000000000
+      internalID: -8653407277956665315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_78
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 240
+        width: 45
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72e0ea51dc8aca50800000000000000
+      internalID: 6542196239509807741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_79
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 64
+        width: 271
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3feead05116d370800000000000000
+      internalID: 8346877998345941964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_80
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 270
+        width: 94
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f598bcaaaa92c010800000000000000
+      internalID: 1207697707921610228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_81
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 186
+        width: 302
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a0117893c3cede0800000000000000
+      internalID: -1302599974440072679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_82
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 328
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2873f7e3705ba0e90800000000000000
+      internalID: -7058630423231907966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_83
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 306
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678e781dc3da04530800000000000000
+      internalID: 3837257359244650614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_84
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 205
+        width: 167
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9a7fec39f306f30800000000000000
+      internalID: 4566719926218762674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_85
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 205
+        width: 172
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e740cd6318baffd30800000000000000
+      internalID: 4467477926834340990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_86
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 206
+        width: 167
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5974129fe2b380010800000000000000
+      internalID: 1155238377354774421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_87
+      rect:
+        serializedVersion: 2
+        x: 2212
+        y: 206
+        width: 166
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b0f7bd7d7f77d30800000000000000
+      internalID: 4429281265014737694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_88
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 216
+        width: 52
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8518b92daec3e5100800000000000000
+      internalID: 98583221102149976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_89
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 281
+        width: 59
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddf3d399b751a540800000000000000
+      internalID: 5017387914428153310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_90
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 240
+        width: 74
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb50e9615671acd0800000000000000
+      internalID: -2548625822074250318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_91
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 270
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62985f7b6c9cb120800000000000000
+      internalID: 2430989884385170028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_92
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 162
+        width: 53
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac41e6701f83a480800000000000000
+      internalID: -8889103938622501727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_93
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 227
+        width: 70
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c31910f6ef7e010800000000000000
+      internalID: 1218221976948128798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_94
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 215
+        width: 54
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa229677e2878d40800000000000000
+      internalID: 5586577793414736558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_95
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 182
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c7bd07e2b7918d0800000000000000
+      internalID: -2875131447707206602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_96
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 206
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784439be29fde78d0800000000000000
+      internalID: -2846592092341058425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_97
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 194
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e481020047784a6e0800000000000000
+      internalID: -1827186616517519282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_98
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 65
+        width: 300
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7097fc1edda0db60800000000000000
+      internalID: 7768900526694436986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_99
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 203
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3baec8c1c9487fac0800000000000000
+      internalID: -3821439952771814733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_100
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 162
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ec272785fec1180800000000000000
+      internalID: -9143169980312662375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_101
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 139
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57adffb4ed846f360800000000000000
+      internalID: 7203024773620685429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_102
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 140
+        width: 72
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70d01ff2d98dfc80800000000000000
+      internalID: -8287316199976415105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_103
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 153
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcbe38e1e72641d40800000000000000
+      internalID: 5554172534272027595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_104
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 117
+        width: 74
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161c6bddf0beadbf0800000000000000
+      internalID: -298667971889938079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_105
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 132
+        width: 94
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43cc68b68b79cd60800000000000000
+      internalID: 7910990039002956619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_106
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 26
+        width: 171
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f317e663eab7299f0800000000000000
+      internalID: -463171823498006209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_107
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 32
+        width: 150
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5864545de3a9da9a0800000000000000
+      internalID: -6220145915672050043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_108
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 26
+        width: 168
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c5172d14a593180800000000000000
+      internalID: -9135171130394321774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_109
+      rect:
+        serializedVersion: 2
+        x: 2213
+        y: 0
+        width: 187
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc4e32cf64973550800000000000000
+      internalID: 6140539824664104176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_110
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 135
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a00b6825c62f2b0800000000000000
+      internalID: -5552256288891598232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_111
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 62
+        width: 76
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c77df8a6b5c89f0800000000000000
+      internalID: -464896148288078804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_112
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 52
+        width: 47
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58197bc9aedae300800000000000000
+      internalID: 282282747508627546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_113
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 118
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0e53d4e6b355ba0800000000000000
+      internalID: -6100904775275650911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_114
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 106
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500f59457f8097190800000000000000
+      internalID: -7964324607658954747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_115
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 55
+        width: 57
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0dce1aa4c39c040800000000000000
+      internalID: 4668328779988127957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_116
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 150
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd29da3c676f56fe0800000000000000
+      internalID: -1196279136047492385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_117
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 78
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5636ed61c9b6320800000000000000
+      internalID: 2552305235869787577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_118
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 97
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b999e41e94f93330800000000000000
+      internalID: 3691250329399695801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_119
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 61
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c707b799b569f9ea0800000000000000
+      internalID: -5863802869651902340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_120
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 52
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea82f563a93d69cd0800000000000000
+      internalID: -2551619479568176978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Generated Image June 07, 2026 - 8_59AM-Photoroom_121
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 65
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377f03697530cb900800000000000000
+      internalID: 701439316679784307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_0: 4305617179955782359
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_1: -6503143021256131469
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_10: -331333295078623527
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_100: -9143169980312662375
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_101: 7203024773620685429
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_102: -8287316199976415105
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_103: 5554172534272027595
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_104: -298667971889938079
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_105: 7910990039002956619
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_106: -463171823498006209
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_107: -6220145915672050043
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_108: -9135171130394321774
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_109: 6140539824664104176
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_11: -7412320734409219223
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_110: -5552256288891598232
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_111: -464896148288078804
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_112: 282282747508627546
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_113: -6100904775275650911
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_114: -7964324607658954747
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_115: 4668328779988127957
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_116: -1196279136047492385
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_117: 2552305235869787577
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_118: 3691250329399695801
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_119: -5863802869651902340
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_12: -505258630852611901
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_120: -2551619479568176978
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_121: 701439316679784307
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_13: 273764348968698469
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_14: -6640204154886694337
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_15: -8146095653551003402
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_16: -2376873462505066587
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_17: 6894376149352293920
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_18: 22407881318991730
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_19: 2760349145940708306
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_2: -1387641510942902093
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_20: 2281121625001185264
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_21: 151440706053397989
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_22: 1724243611749923017
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_23: -3043265928545772262
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_24: -6305381926962581863
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_25: 7079684143899024322
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_26: -3640944639482771767
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_27: -2206586904742824758
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_28: 245096233182729536
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_29: 5992071988918091811
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_3: 7694275363178585234
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_30: 3971816466440158059
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_31: 1253954695488509583
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_32: 5479375614276040765
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_33: -806566397857886336
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_34: -1993642933032893440
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_35: -2318527766535055959
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_36: -8579684854848825974
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_37: -6796207738379915994
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_38: 1855927584555065672
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_39: -5698790524573310085
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_4: -5186808792129523007
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_40: 7103323117003651169
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_41: -6154791338751322880
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_42: -7277904370018746746
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_43: -7119902943201683317
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_44: -5986395758588537849
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_45: 4927788806021628910
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_46: 1306068294998728545
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_47: 5810422289094798285
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_48: -969785370435623711
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_49: -4959928117056578895
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_5: 7837014748487227476
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_50: -2526377094825270458
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_51: -5914525292500984309
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_52: -8506817933013847184
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_53: 6151870704453348998
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_54: -4534270366397301052
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_55: -3863609801714583623
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_56: -4619991565839409469
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_57: -7074949794653075652
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_58: 3434105218268600091
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_59: 7374776615780334968
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_6: 5388053575934410363
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_60: 2494878991266326458
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_61: -3456654976890100444
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_62: 9040563036142114273
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_63: 8363500232490526072
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_64: 5137747205725733974
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_65: 5195606277575696483
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_66: 2924023946659390982
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_67: -3725901720560936392
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_68: 1742693325807680306
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_69: 7260905118683771257
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_7: 4282130337516901352
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_70: 1032253768177063075
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_71: 2736486816502969672
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_72: 1167901491343133526
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_73: 3840860775067270677
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_74: 5178952533131121012
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_75: 7575156370450648106
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_76: 8526291584891665623
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_77: -8653407277956665315
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_78: 6542196239509807741
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_79: 8346877998345941964
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_8: 2309662007025636926
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_80: 1207697707921610228
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_81: -1302599974440072679
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_82: -7058630423231907966
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_83: 3837257359244650614
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_84: 4566719926218762674
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_85: 4467477926834340990
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_86: 1155238377354774421
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_87: 4429281265014737694
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_88: 98583221102149976
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_89: 5017387914428153310
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_9: 1629952884546337436
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_90: -2548625822074250318
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_91: 2430989884385170028
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_92: -8889103938622501727
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_93: 1218221976948128798
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_94: 5586577793414736558
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_95: -2875131447707206602
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_96: -2846592092341058425
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_97: -1827186616517519282
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_98: 7768900526694436986
+      Generated Image June 07, 2026 - 8_59AM-Photoroom_99: -3821439952771814733
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

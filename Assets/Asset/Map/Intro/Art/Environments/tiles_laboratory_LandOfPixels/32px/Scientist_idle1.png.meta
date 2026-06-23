@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 547ac500e5cb27548b235e03e1d2b576
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -738571317121419647
+    second: Scientist_idle1_0
+  - first:
+      213: 701435804628284718
+    second: Scientist_idle1_1
+  - first:
+      213: -4210515128286179857
+    second: Scientist_idle1_2
+  - first:
+      213: -2355061783567619787
+    second: Scientist_idle1_3
+  - first:
+      213: -4338237806839388027
+    second: Scientist_idle1_4
+  - first:
+      213: 8421491201658733251
+    second: Scientist_idle1_5
+  - first:
+      213: 791452009075745950
+    second: Scientist_idle1_6
+  - first:
+      213: 4934247053284829783
+    second: Scientist_idle1_7
+  - first:
+      213: 2911239429366615122
+    second: Scientist_idle1_8
+  - first:
+      213: -6152565046736379680
+    second: Scientist_idle1_9
+  - first:
+      213: -2125349959369328650
+    second: Scientist_idle1_10
+  - first:
+      213: -786689362563933722
+    second: Scientist_idle1_11
+  - first:
+      213: 5017505302881463909
+    second: Scientist_idle1_12
+  - first:
+      213: 9082501097626371864
+    second: Scientist_idle1_13
+  - first:
+      213: 3995156862952508258
+    second: Scientist_idle1_14
+  - first:
+      213: -168504827896252283
+    second: Scientist_idle1_15
+  - first:
+      213: 5809660258333852424
+    second: Scientist_idle1_16
+  - first:
+      213: -656777090610174419
+    second: Scientist_idle1_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Scientist_idle1_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 519
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1867fa9dc4110c5f0800000000000000
+      internalID: -738571317121419647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 519
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25fb9fd5200cb900800000000000000
+      internalID: 701435804628284718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 519
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed08119cce3195c0800000000000000
+      internalID: -4210515128286179857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 519
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539aa5619c3215fd0800000000000000
+      internalID: -2355061783567619787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_4
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 411
+        width: 78
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5882b2c13bb7bc3c0800000000000000
+      internalID: -4338237806839388027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_5
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 411
+        width: 86
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c242f101a52fd470800000000000000
+      internalID: 8421491201658733251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_6
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 411
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94aab1b86dcbfa00800000000000000
+      internalID: 791452009075745950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_7
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 411
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a6f0d5d87f97440800000000000000
+      internalID: 4934247053284829783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_8
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 410
+        width: 78
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c028b26dcc66820800000000000000
+      internalID: 2911239429366615122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_9
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 315
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e02bcb00b2bd9aa0800000000000000
+      internalID: -6152565046736379680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_10
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 315
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f77668f87d3182e0800000000000000
+      internalID: -2125349959369328650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_11
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 313
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e95ccb513e1515f0800000000000000
+      internalID: -786689362563933722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_12
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 313
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e63e43d72c1a540800000000000000
+      internalID: 5017505302881463909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_13
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 313
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8178d1c80a68b0e70800000000000000
+      internalID: 9082501097626371864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_14
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 216
+        width: 46
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b8f36eff5a17730800000000000000
+      internalID: 3995156862952508258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_15
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 216
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5883e4670c959adf0800000000000000
+      internalID: -168504827896252283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_16
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 216
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80381bb593f00a050800000000000000
+      internalID: 5809660258333852424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scientist_idle1_17
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 216
+        width: 46
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26e09147b8a2e6f0800000000000000
+      internalID: -656777090610174419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Scientist_idle1_0: -738571317121419647
+      Scientist_idle1_1: 701435804628284718
+      Scientist_idle1_10: -2125349959369328650
+      Scientist_idle1_11: -786689362563933722
+      Scientist_idle1_12: 5017505302881463909
+      Scientist_idle1_13: 9082501097626371864
+      Scientist_idle1_14: 3995156862952508258
+      Scientist_idle1_15: -168504827896252283
+      Scientist_idle1_16: 5809660258333852424
+      Scientist_idle1_17: -656777090610174419
+      Scientist_idle1_2: -4210515128286179857
+      Scientist_idle1_3: -2355061783567619787
+      Scientist_idle1_4: -4338237806839388027
+      Scientist_idle1_5: 8421491201658733251
+      Scientist_idle1_6: 791452009075745950
+      Scientist_idle1_7: 4934247053284829783
+      Scientist_idle1_8: 2911239429366615122
+      Scientist_idle1_9: -6152565046736379680
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

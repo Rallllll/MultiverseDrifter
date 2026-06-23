@@ -1,0 +1,418 @@
+fileFormatVersion: 2
+guid: 19c5ee1383c4a1c4fa2e0c4f87679bae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7712042281195804222
+    second: Attack-export_0
+  - first:
+      213: 7655156454749785132
+    second: Attack-export_1
+  - first:
+      213: -7841075688668482632
+    second: Attack-export_2
+  - first:
+      213: 1161292187790512777
+    second: Attack-export_3
+  - first:
+      213: 8974075948578662648
+    second: Attack-export_4
+  - first:
+      213: 8836476734867483978
+    second: Attack-export_5
+  - first:
+      213: -3438452594899311747
+    second: Attack-export_6
+  - first:
+      213: -410750205113588953
+    second: Attack-export_7
+  - first:
+      213: -3752547341489284283
+    second: Attack-export_8
+  - first:
+      213: 4561346328105569809
+    second: Attack-export_9
+  - first:
+      213: -7259025798531773993
+    second: Attack-export_10
+  - first:
+      213: -616184397446291417
+    second: Attack-export_11
+  - first:
+      213: -8511975304422695276
+    second: Attack-export_12
+  - first:
+      213: -8527177533166650217
+    second: Attack-export_13
+  - first:
+      213: 1428024855236488953
+    second: Attack-export_14
+  - first:
+      213: 8375591165435662009
+    second: Attack-export_15
+  - first:
+      213: 1489720400466494628
+    second: Attack-export_16
+  - first:
+      213: -6836000052718986930
+    second: Attack-export_17
+  - first:
+      213: 7645130278432288437
+    second: Attack-export_18
+  - first:
+      213: 4344667857976455153
+    second: Attack-export_19
+  - first:
+      213: -2325012779905484981
+    second: Attack-export_20
+  - first:
+      213: 6101616055627390567
+    second: Attack-export_21
+  - first:
+      213: 6990024522637659738
+    second: Attack-export_22
+  - first:
+      213: -5166888318823576333
+    second: Attack-export_23
+  - first:
+      213: -2830981115440270688
+    second: Attack-export_24
+  - first:
+      213: -8114657058595091733
+    second: Attack-export_25
+  - first:
+      213: 8800128163373102424
+    second: Attack-export_26
+  - first:
+      213: -1749702263452943637
+    second: Attack-export_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Attack-export_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 49
+        width: 83
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9e788c76259f490800000000000000
+      internalID: -7712042281195804222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack-export_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 48
+        width: 82
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8686e47825a8c70800000000000000
+      internalID: 8974075948578662648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack-export_6
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 48
+        width: 81
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73a10825992840d0800000000000000
+      internalID: -3438452594899311747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack-export_8
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 48
+        width: 78
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bd1b323164cebc0800000000000000
+      internalID: -3752547341489284283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack-export_9
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 49
+        width: 86
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ec34081582d4f30800000000000000
+      internalID: 4561346328105569809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack-export_13
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 48
+        width: 82
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cf8e6663169a980800000000000000
+      internalID: -8527177533166650217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack-export_15
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 48
+        width: 81
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be41b70ac31c3470800000000000000
+      internalID: 8375591165435662009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack-export_17
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 48
+        width: 78
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e491225bb26a121a0800000000000000
+      internalID: -6836000052718986930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8357288ca8c41f94cb6dc15eee28e944
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Attack-export_0: -7712042281195804222
+      Attack-export_1: 7655156454749785132
+      Attack-export_10: -7259025798531773993
+      Attack-export_11: -616184397446291417
+      Attack-export_12: -8511975304422695276
+      Attack-export_13: -8527177533166650217
+      Attack-export_14: 1428024855236488953
+      Attack-export_15: 8375591165435662009
+      Attack-export_16: 1489720400466494628
+      Attack-export_17: -6836000052718986930
+      Attack-export_18: 7645130278432288437
+      Attack-export_19: 4344667857976455153
+      Attack-export_2: -7841075688668482632
+      Attack-export_20: -2325012779905484981
+      Attack-export_21: 6101616055627390567
+      Attack-export_22: 6990024522637659738
+      Attack-export_23: -5166888318823576333
+      Attack-export_24: -2830981115440270688
+      Attack-export_25: -8114657058595091733
+      Attack-export_26: 8800128163373102424
+      Attack-export_27: -1749702263452943637
+      Attack-export_3: 1161292187790512777
+      Attack-export_4: 8974075948578662648
+      Attack-export_5: 8836476734867483978
+      Attack-export_6: -3438452594899311747
+      Attack-export_7: -410750205113588953
+      Attack-export_8: -3752547341489284283
+      Attack-export_9: 4561346328105569809
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

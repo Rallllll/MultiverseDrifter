@@ -1,0 +1,1781 @@
+fileFormatVersion: 2
+guid: 9bfcaad5a5099dc46b7eca836bc2c4f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8073394205790004651
+    second: Zombie_Gun_0
+  - first:
+      213: -2516463765035700587
+    second: Zombie_Gun_1
+  - first:
+      213: 6875917140199238084
+    second: Zombie_Gun_2
+  - first:
+      213: 4507396505052244762
+    second: Zombie_Gun_3
+  - first:
+      213: 7842835682915657271
+    second: Zombie_Gun_4
+  - first:
+      213: -3779939218546335452
+    second: Zombie_Gun_5
+  - first:
+      213: -2535745566431263126
+    second: Zombie_Gun_6
+  - first:
+      213: -6651860407703872677
+    second: Zombie_Gun_7
+  - first:
+      213: 29868138265873885
+    second: Zombie_Gun_8
+  - first:
+      213: 4212065180034128894
+    second: Zombie_Gun_9
+  - first:
+      213: -2170770242971986267
+    second: Zombie_Gun_10
+  - first:
+      213: 2747986604929068680
+    second: Zombie_Gun_11
+  - first:
+      213: 8108096756659256650
+    second: Zombie_Gun_12
+  - first:
+      213: 3506642515593322583
+    second: Zombie_Gun_13
+  - first:
+      213: -4264000170270572693
+    second: Zombie_Gun_14
+  - first:
+      213: 30345269430805125
+    second: Zombie_Gun_15
+  - first:
+      213: -907172911432346601
+    second: Zombie_Gun_16
+  - first:
+      213: -8415743256592957531
+    second: Zombie_Gun_17
+  - first:
+      213: 2449431909440939969
+    second: Zombie_Gun_18
+  - first:
+      213: -3258683411097218904
+    second: Zombie_Gun_19
+  - first:
+      213: -1227322200727753800
+    second: Zombie_Gun_20
+  - first:
+      213: 83710739579721889
+    second: Zombie_Gun_21
+  - first:
+      213: -2781313748544034365
+    second: Zombie_Gun_22
+  - first:
+      213: 5058346863666702086
+    second: Zombie_Gun_23
+  - first:
+      213: -1186067384988637079
+    second: Zombie_Gun_24
+  - first:
+      213: 4532317879369566840
+    second: Zombie_Gun_25
+  - first:
+      213: -5675671605172650169
+    second: Zombie_Gun_26
+  - first:
+      213: 3536158364638256006
+    second: Zombie_Gun_27
+  - first:
+      213: -7153152836529708060
+    second: Zombie_Gun_28
+  - first:
+      213: 3375187695294068847
+    second: Zombie_Gun_29
+  - first:
+      213: 2327726379174962246
+    second: Zombie_Gun_30
+  - first:
+      213: 6705251094593876400
+    second: Zombie_Gun_31
+  - first:
+      213: 8953125152469023869
+    second: Zombie_Gun_32
+  - first:
+      213: -4882240379653539708
+    second: Zombie_Gun_33
+  - first:
+      213: -7633656383533372895
+    second: Zombie_Gun_34
+  - first:
+      213: -1314395735171328994
+    second: Zombie_Gun_35
+  - first:
+      213: -7460881407837469742
+    second: Zombie_Gun_36
+  - first:
+      213: 8388007200549632337
+    second: Zombie_Gun_37
+  - first:
+      213: -4121531684991913754
+    second: Zombie_Gun_38
+  - first:
+      213: 4847811688685974610
+    second: Zombie_Gun_39
+  - first:
+      213: -1287087987831490602
+    second: Zombie_Gun_40
+  - first:
+      213: -1277547279839082240
+    second: Zombie_Gun_41
+  - first:
+      213: 2015701517426440005
+    second: Zombie_Gun_42
+  - first:
+      213: 2007712749685431339
+    second: Zombie_Gun_43
+  - first:
+      213: -6513268828461125785
+    second: Zombie_Gun_44
+  - first:
+      213: 5926325585948487163
+    second: Zombie_Gun_45
+  - first:
+      213: -7280343561583044989
+    second: Zombie_Gun_46
+  - first:
+      213: -4729396014720254284
+    second: Zombie_Gun_47
+  - first:
+      213: -8631397148582337197
+    second: Zombie_Gun_48
+  - first:
+      213: -647652753336413507
+    second: Zombie_Gun_49
+  - first:
+      213: 260231196062252346
+    second: Zombie_Gun_50
+  - first:
+      213: 2320940553208000699
+    second: Zombie_Gun_51
+  - first:
+      213: -3792895806077838292
+    second: Zombie_Gun_52
+  - first:
+      213: -4442562815052126093
+    second: Zombie_Gun_53
+  - first:
+      213: -3890853040615129797
+    second: Zombie_Gun_54
+  - first:
+      213: -4903639721625120955
+    second: Zombie_Gun_55
+  - first:
+      213: 8486963744138733579
+    second: Zombie_Gun_56
+  - first:
+      213: -72557088394781880
+    second: Zombie_Gun_57
+  - first:
+      213: -9128612839068294363
+    second: Zombie_Gun_58
+  - first:
+      213: -4162813476139660749
+    second: Zombie_Gun_59
+  - first:
+      213: 4166831575882965110
+    second: Zombie_Gun_60
+  - first:
+      213: 5762553175076965818
+    second: Zombie_Gun_61
+  - first:
+      213: -8633691377572434394
+    second: Zombie_Gun_62
+  - first:
+      213: 5718195720622496142
+    second: Zombie_Gun_63
+  - first:
+      213: 992796009152160892
+    second: Zombie_Gun_64
+  - first:
+      213: 2756001024720656472
+    second: Zombie_Gun_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zombie_Gun_0
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1943
+        width: 76
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba56fc761457a0070800000000000000
+      internalID: 8073394205790004651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_1
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1943
+        width: 76
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ea7ead989b31dd0800000000000000
+      internalID: -2516463765035700587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_2
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 1943
+        width: 76
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c96896753a2c6f50800000000000000
+      internalID: 6875917140199238084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_3
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 1943
+        width: 76
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1be9797d3d7d8e30800000000000000
+      internalID: 4507396505052244762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_4
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 1943
+        width: 76
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73622ff108957dc60800000000000000
+      internalID: 7842835682915657271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_5
+      rect:
+        serializedVersion: 2
+        x: 3270
+        y: 1943
+        width: 76
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4216af5ce45fa8bc0800000000000000
+      internalID: -3779939218546335452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_6
+      rect:
+        serializedVersion: 2
+        x: 3878
+        y: 1943
+        width: 104
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66c710a7d83fccd0800000000000000
+      internalID: -2535745566431263126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_7
+      rect:
+        serializedVersion: 2
+        x: 4478
+        y: 1943
+        width: 103
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b5357c338dfa3a0800000000000000
+      internalID: -6651860407703872677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_8
+      rect:
+        serializedVersion: 2
+        x: 5078
+        y: 1943
+        width: 133
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd807bd9ec1a6000800000000000000
+      internalID: 29868138265873885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_10
+      rect:
+        serializedVersion: 2
+        x: 5678
+        y: 1942
+        width: 139
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a69aaa17ffdfd1e0800000000000000
+      internalID: -2170770242971986267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_11
+      rect:
+        serializedVersion: 2
+        x: 5783
+        y: 2032
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e245af14fc22620800000000000000
+      internalID: 2747986604929068680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_12
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1571
+        width: 146
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4dfb29aa0fb58070800000000000000
+      internalID: 8108096756659256650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_14
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1573
+        width: 104
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f31d0df6a33d4c0800000000000000
+      internalID: -4264000170270572693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_15
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 1573
+        width: 104
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582690d9cdecb6000800000000000000
+      internalID: 30345269430805125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_16
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 1573
+        width: 104
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714d7302b031963f0800000000000000
+      internalID: -907172911432346601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_17
+      rect:
+        serializedVersion: 2
+        x: 2678
+        y: 1573
+        width: 104
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af33edb816453b80800000000000000
+      internalID: -8415743256592957531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_18
+      rect:
+        serializedVersion: 2
+        x: 3275
+        y: 1573
+        width: 107
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7ebbf08512ef120800000000000000
+      internalID: 2449431909440939969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_19
+      rect:
+        serializedVersion: 2
+        x: 3875
+        y: 1573
+        width: 107
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0971ee3b4d6c2d0800000000000000
+      internalID: -3258683411097218904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_20
+      rect:
+        serializedVersion: 2
+        x: 4474
+        y: 1573
+        width: 108
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbeba806fca7fee0800000000000000
+      internalID: -1227322200727753800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_21
+      rect:
+        serializedVersion: 2
+        x: 5078
+        y: 1573
+        width: 104
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8d8806976692100800000000000000
+      internalID: 83710739579721889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_22
+      rect:
+        serializedVersion: 2
+        x: 5678
+        y: 1573
+        width: 104
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c96f19b1e9c669d0800000000000000
+      internalID: -2781313748544034365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_25
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1203
+        width: 74
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a89f8191706ee30800000000000000
+      internalID: 4532317879369566840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_26
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1203
+        width: 64
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fb9effeb6fb31b0800000000000000
+      internalID: -5675671605172650169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_27
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 1203
+        width: 56
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b1ac91c45f21130800000000000000
+      internalID: 3536158364638256006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_28
+      rect:
+        serializedVersion: 2
+        x: 2068
+        y: 1203
+        width: 46
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3a19ae465eabc90800000000000000
+      internalID: -7153152836529708060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_29
+      rect:
+        serializedVersion: 2
+        x: 2668
+        y: 1203
+        width: 46
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68b54c835317de20800000000000000
+      internalID: 3375187695294068847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_30
+      rect:
+        serializedVersion: 2
+        x: 3266
+        y: 1203
+        width: 56
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644a70d1fcebd4020800000000000000
+      internalID: 2327726379174962246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_31
+      rect:
+        serializedVersion: 2
+        x: 3854
+        y: 1203
+        width: 72
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b131173856dd0d50800000000000000
+      internalID: 6705251094593876400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_32
+      rect:
+        serializedVersion: 2
+        x: 4456
+        y: 1203
+        width: 66
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cf786f3e3ef3c70800000000000000
+      internalID: 8953125152469023869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_33
+      rect:
+        serializedVersion: 2
+        x: 5060
+        y: 1203
+        width: 54
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488beaeed3cce3cb0800000000000000
+      internalID: -4882240379653539708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_34
+      rect:
+        serializedVersion: 2
+        x: 5668
+        y: 1203
+        width: 46
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12aa91ac6fdcf0690800000000000000
+      internalID: -7633656383533372895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_35
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 833
+        width: 48
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1413d6fa0452cde0800000000000000
+      internalID: -1314395735171328994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_36
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 833
+        width: 58
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3088693ef957890800000000000000
+      internalID: -7460881407837469742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_37
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 833
+        width: 90
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159fd2a7b10386470800000000000000
+      internalID: 8388007200549632337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_38
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 853
+        width: 102
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e03a81f4c06dc6c0800000000000000
+      internalID: -4121531684991913754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_39
+      rect:
+        serializedVersion: 2
+        x: 2648
+        y: 833
+        width: 90
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2543d1acb03e64340800000000000000
+      internalID: 4847811688685974610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_40
+      rect:
+        serializedVersion: 2
+        x: 3252
+        y: 833
+        width: 70
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7b1aa5b48532ee0800000000000000
+      internalID: -1287087987831490602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_41
+      rect:
+        serializedVersion: 2
+        x: 3864
+        y: 833
+        width: 58
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009cc69848d354ee0800000000000000
+      internalID: -1277547279839082240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_42
+      rect:
+        serializedVersion: 2
+        x: 4452
+        y: 833
+        width: 70
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5473b67b9d539fb10800000000000000
+      internalID: 2015701517426440005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_43
+      rect:
+        serializedVersion: 2
+        x: 5044
+        y: 833
+        width: 84
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cd508cb14dcdb10800000000000000
+      internalID: 2007712749685431339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_44
+      rect:
+        serializedVersion: 2
+        x: 5640
+        y: 855
+        width: 100
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f23f062883c95a0800000000000000
+      internalID: -6513268828461125785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_45
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 463
+        width: 94
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfda4cda8b98e3250800000000000000
+      internalID: 5926325585948487163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_46
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 463
+        width: 72
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3865a098a1607fa90800000000000000
+      internalID: -7280343561583044989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_47
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 463
+        width: 60
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be737cc16fcd5eb0800000000000000
+      internalID: -4729396014720254284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_48
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 516
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3552e63460e173880800000000000000
+      internalID: -8631397148582337197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_49
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 538
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2549390431307f0800000000000000
+      internalID: -647652753336413507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_50
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 463
+        width: 108
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3df3c0e4e68c9300800000000000000
+      internalID: 260231196062252346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_51
+      rect:
+        serializedVersion: 2
+        x: 2645
+        y: 538
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0f2c2e223a53020800000000000000
+      internalID: 2320940553208000699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_52
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 464
+        width: 105
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c59a82c5dec5bc0800000000000000
+      internalID: -3792895806077838292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_53
+      rect:
+        serializedVersion: 2
+        x: 3228
+        y: 463
+        width: 113
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378657c48a8d852c0800000000000000
+      internalID: -4442562815052126093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_54
+      rect:
+        serializedVersion: 2
+        x: 3858
+        y: 463
+        width: 70
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3df2e036c9e00ac0800000000000000
+      internalID: -3890853040615129797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_55
+      rect:
+        serializedVersion: 2
+        x: 4444
+        y: 463
+        width: 82
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f0a0e57a5c2fbb0800000000000000
+      internalID: -4903639721625120955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_56
+      rect:
+        serializedVersion: 2
+        x: 5034
+        y: 463
+        width: 90
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0822073f80c7c570800000000000000
+      internalID: 8486963744138733579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_57
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 524
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84bda4866b93efef0800000000000000
+      internalID: -72557088394781880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_58
+      rect:
+        serializedVersion: 2
+        x: 3234
+        y: 530
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523a3430df6a05180800000000000000
+      internalID: -9128612839068294363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_59
+      rect:
+        serializedVersion: 2
+        x: 2653
+        y: 512
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a8c70f237ba36c0800000000000000
+      internalID: -4162813476139660749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_60
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 518
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670a26fcd3f83d930800000000000000
+      internalID: 4166831575882965110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_61
+      rect:
+        serializedVersion: 2
+        x: 3241
+        y: 506
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd03c7d493b8ff40800000000000000
+      internalID: 5762553175076965818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_62
+      rect:
+        serializedVersion: 2
+        x: 5622
+        y: 463
+        width: 100
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e21737f67fe2880800000000000000
+      internalID: -8633691377572434394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_63
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 93
+        width: 100
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89dcdb26bc1b5f40800000000000000
+      internalID: 5718195720622496142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_64
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 93
+        width: 100
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74a0f3d5be17cd00800000000000000
+      internalID: 992796009152160892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_65
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 93
+        width: 100
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858561f74584f3620800000000000000
+      internalID: 2756001024720656472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Gun_9
+      rect:
+        serializedVersion: 2
+        x: 2046
+        y: 425
+        width: 154
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ac196902295bf045815dc8542507903
+      internalID: 4212065180034128894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b91e96032c6fb24ba49fb119a81d4d5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zombie_Gun_0: 8073394205790004651
+      Zombie_Gun_1: -2516463765035700587
+      Zombie_Gun_10: -2170770242971986267
+      Zombie_Gun_11: 2747986604929068680
+      Zombie_Gun_12: 8108096756659256650
+      Zombie_Gun_13: 3506642515593322583
+      Zombie_Gun_14: -4264000170270572693
+      Zombie_Gun_15: 30345269430805125
+      Zombie_Gun_16: -907172911432346601
+      Zombie_Gun_17: -8415743256592957531
+      Zombie_Gun_18: 2449431909440939969
+      Zombie_Gun_19: -3258683411097218904
+      Zombie_Gun_2: 6875917140199238084
+      Zombie_Gun_20: -1227322200727753800
+      Zombie_Gun_21: 83710739579721889
+      Zombie_Gun_22: -2781313748544034365
+      Zombie_Gun_23: 5058346863666702086
+      Zombie_Gun_24: -1186067384988637079
+      Zombie_Gun_25: 4532317879369566840
+      Zombie_Gun_26: -5675671605172650169
+      Zombie_Gun_27: 3536158364638256006
+      Zombie_Gun_28: -7153152836529708060
+      Zombie_Gun_29: 3375187695294068847
+      Zombie_Gun_3: 4507396505052244762
+      Zombie_Gun_30: 2327726379174962246
+      Zombie_Gun_31: 6705251094593876400
+      Zombie_Gun_32: 8953125152469023869
+      Zombie_Gun_33: -4882240379653539708
+      Zombie_Gun_34: -7633656383533372895
+      Zombie_Gun_35: -1314395735171328994
+      Zombie_Gun_36: -7460881407837469742
+      Zombie_Gun_37: 8388007200549632337
+      Zombie_Gun_38: -4121531684991913754
+      Zombie_Gun_39: 4847811688685974610
+      Zombie_Gun_4: 7842835682915657271
+      Zombie_Gun_40: -1287087987831490602
+      Zombie_Gun_41: -1277547279839082240
+      Zombie_Gun_42: 2015701517426440005
+      Zombie_Gun_43: 2007712749685431339
+      Zombie_Gun_44: -6513268828461125785
+      Zombie_Gun_45: 5926325585948487163
+      Zombie_Gun_46: -7280343561583044989
+      Zombie_Gun_47: -4729396014720254284
+      Zombie_Gun_48: -8631397148582337197
+      Zombie_Gun_49: -647652753336413507
+      Zombie_Gun_5: -3779939218546335452
+      Zombie_Gun_50: 260231196062252346
+      Zombie_Gun_51: 2320940553208000699
+      Zombie_Gun_52: -3792895806077838292
+      Zombie_Gun_53: -4442562815052126093
+      Zombie_Gun_54: -3890853040615129797
+      Zombie_Gun_55: -4903639721625120955
+      Zombie_Gun_56: 8486963744138733579
+      Zombie_Gun_57: -72557088394781880
+      Zombie_Gun_58: -9128612839068294363
+      Zombie_Gun_59: -4162813476139660749
+      Zombie_Gun_6: -2535745566431263126
+      Zombie_Gun_60: 4166831575882965110
+      Zombie_Gun_61: 5762553175076965818
+      Zombie_Gun_62: -8633691377572434394
+      Zombie_Gun_63: 5718195720622496142
+      Zombie_Gun_64: 992796009152160892
+      Zombie_Gun_65: 2756001024720656472
+      Zombie_Gun_66: -1468391024
+      Zombie_Gun_7: -6651860407703872677
+      Zombie_Gun_8: 29868138265873885
+      Zombie_Gun_9: 4212065180034128894
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
