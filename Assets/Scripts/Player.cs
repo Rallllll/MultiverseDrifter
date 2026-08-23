@@ -13,7 +13,7 @@ public class Player : MonoBehaviour
     [Header("Health")]
     public float maxHp = 100f; // Đã sửa thành public
     public float currentHp;    // Đã sửa thành public
-    [SerializeField] private Image hpBar;
+    [SerializeField] private HealthBar healthBarUI;
 
     [Header("Dash Settings")]
     [SerializeField] private float dashSpeed = 15f;
@@ -199,9 +199,10 @@ public class Player : MonoBehaviour
 
     private void UpdateHpBar()
     {
-        if (hpBar != null)
+        if (healthBarUI != null)
         {
-            hpBar.fillAmount = currentHp / maxHp;
+            // Gửi số máu sang cho file UI Toolkit xử lý đổi ảnh
+            healthBarUI.UpdateHealthUI(currentHp, maxHp);
         }
     }
 

@@ -112,7 +112,7 @@ public class CanChien : MonoBehaviour
         if (collision.gameObject.CompareTag("PlayerBullet"))
         {
             TakeDamage(1);
-            Destroy(collision.gameObject);
+
         }
     }
 

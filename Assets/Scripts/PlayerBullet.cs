@@ -48,6 +48,7 @@ public class PlayerBullet : MonoBehaviour
                 tx.TakeDamage(damage);
                 SpawnBlood();
             }
+            ObjectPooler.Instance.ReturnToPool(gameObject);
         }
         else if (collision.CompareTag("Surround") || collision.CompareTag("Destruct") || collision.CompareTag("Wall"))
         {

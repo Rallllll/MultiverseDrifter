@@ -1,0 +1,3 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="HealthBarImage" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UIHealthBar/06.png?fileID=6112514990092026564&amp;guid=598a603baef1d0c4dbd1a7dfbb7c5eb4&amp;type=3#06_16&quot;); background-size: 88% 100%; -unity-background-scale-mode: stretch-to-fill; position: absolute; height: 36px; width: 196px; left: 0;"/>
+</ui:UXML>
